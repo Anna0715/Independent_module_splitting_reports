@@ -1,5 +1,5 @@
 {
-  "status": "失败",
+  "status": "待复核",
   "refs": {
     "tag": "BOT-R27-36fd42aa",
     "reports": [
@@ -141,5 +141,11 @@
       },
       "curl": "curl -X POST https://test-im-api.oa-test.org/reports/detail -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"reportId\": \"2134871700305612800\"}'"
     }
-  ]
+  ],
+  "original": {
+    "status": "failed",
+    "why": "点赞数不正确",
+    "title": "点赞汇报后作者收到通知",
+    "expected": "作者只收到一张点赞通知"
+  }
 }

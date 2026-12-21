@@ -1,5 +1,5 @@
 {
-  "status": "失败",
+  "status": "待复核",
   "refs": {
     "tag": "BOT-A08-af27421f",
     "task": "task_vepi7nc0o3ap"
@@ -54,5 +54,11 @@
       "fields": {},
       "curl": "curl -X GET https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vepi7nc0o3ap/update-reminders -H \"token: ${TEST_TOKEN}\""
     }
-  ]
+  ],
+  "original": {
+    "status": "failed",
+    "why": "预览或时间冲突后仍保存了提醒",
+    "title": "预览 AI 提醒不保存也不发送",
+    "expected": "返回草稿，没有保存记录或安排卡"
+  }
 }

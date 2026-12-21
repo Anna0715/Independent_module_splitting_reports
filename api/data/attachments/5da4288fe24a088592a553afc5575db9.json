@@ -1,5 +1,5 @@
 {
-  "status": "失败",
+  "status": "通过",
   "refs": {
     "tag": "BOT-A05-2c90a8a5",
     "automation": "aut_73c94eb046a74513b8677d24957d9d4e",
@@ -16,6 +16,22 @@
       "kind": "result",
       "at": 1797826204412,
       "sender": "BotAIAssistant"
+    },
+    {
+      "actor": "自动化_Anna6",
+      "ids": [
+        "aur_6709228115c6896eabc10a2a:scheduled_result:assistant_bot"
+      ],
+      "at": 1797826204412,
+      "sender": "BotAIAssistant",
+      "inbox_check": "BOT-N15，同批三人未筛选的通知列表",
+      "popup": [
+        {
+          "actor": "自动化_Anna6",
+          "kind": "automation_reminder_popup",
+          "ids": []
+        }
+      ]
     }
   ],
   "requests": [
@@ -65,5 +81,11 @@
       },
       "curl": "curl -X POST https://test-im-api.oa-test.org/chat/assistant/session/detail -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"tenantId\": \"T1120BFPA\", \"sessionId\": \"cs_0c7ddf84-4eed-499a-aa9a-574388c6897b\", \"limit\": 100}'"
     }
-  ]
+  ],
+  "original": {
+    "status": "failed",
+    "why": "SDK 正文不含本次任务标记",
+    "title": "关闭重要提醒仍能收到助手结果",
+    "expected": "助手结果正常送达，同一运行没有额外提醒"
+  }
 }

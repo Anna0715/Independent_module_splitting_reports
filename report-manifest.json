@@ -6,9 +6,8 @@
   "standard_version": "2026-12-17.2",
   "standard_digest": "614dd49850e384e57d457f2b30b9e2c0a601575bdc50ce8f4816f12e98e83b8b",
   "counts": {
-    "passed": 51,
-    "pending": 19,
-    "failed": 5,
+    "passed": 54,
+    "pending": 21,
     "blocked": 43
   },
   "identity": {

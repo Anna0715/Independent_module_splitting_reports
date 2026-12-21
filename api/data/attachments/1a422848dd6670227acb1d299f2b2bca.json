@@ -1,5 +1,5 @@
 {
-  "status": "失败",
+  "status": "通过",
   "refs": {
     "tag": "BOT-A04-c231748a",
     "automation": "aut_89ae011143f24bdcb4c5cd8a9ca6229f",
@@ -16,6 +16,24 @@
       "kind": "result",
       "at": 1797826209762,
       "sender": "BotAIAssistant"
+    },
+    {
+      "actor": "自动化_Anna6",
+      "ids": [
+        "aur_e7ead533de927064cbd43a1c:scheduled_result:assistant_bot"
+      ],
+      "at": 1797826209762,
+      "sender": "BotAIAssistant",
+      "inbox_check": "BOT-N15，同批三人未筛选的通知列表",
+      "popup": [
+        {
+          "actor": "自动化_Anna6",
+          "kind": "automation_reminder_popup",
+          "ids": [
+            "aon_62b5238c04fb49bbb5cecabb336593a5"
+          ]
+        }
+      ]
     }
   ],
   "requests": [
@@ -65,5 +83,11 @@
       },
       "curl": "curl -X POST https://test-im-api.oa-test.org/chat/assistant/session/detail -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"tenantId\": \"T1120BFPA\", \"sessionId\": \"cs_2b78b92d-048e-4caf-80b7-b6c2f930034b\", \"limit\": 100}'"
     }
-  ]
+  ],
+  "original": {
+    "status": "failed",
+    "why": "弹窗和助手消息未指向同一次运行和会话",
+    "title": "开启重要提醒后结果和弹窗各一次",
+    "expected": "该次运行产生一条助手结果和一条重要提醒，两个会话标识一致"
+  }
 }

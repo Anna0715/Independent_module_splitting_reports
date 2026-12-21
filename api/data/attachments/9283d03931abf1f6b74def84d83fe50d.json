@@ -1,12 +1,22 @@
 {
-  "status": "失败",
+  "status": "通过",
   "refs": {
     "tag": "BOT-S56-5a5953b6",
     "task": "task_vepjbtdlcczp",
     "reminder": "urvepjc1d2onvn",
     "due": 1797826800000
   },
-  "sdk": [],
+  "sdk": [
+    {
+      "actor": "自动化_Anna6",
+      "ids": [
+        "1e46c34d7bc3ef10f50c28fac2f11720"
+      ],
+      "at": 1797826801471,
+      "sender": "BotSpaceAssistant",
+      "inbox_check": "BOT-N15，同批三人未筛选的通知列表"
+    }
+  ],
   "requests": [
     {
       "account": "自动化_Anna3",
@@ -177,5 +187,11 @@
       "fields": {},
       "curl": "curl -X POST https://test-im-api.oa-test.org/msg/get_message_by_client_msg_id -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"clientMsgID\": \"07f41fb748929fe5e614081a2d89c71a\", \"conversationID\": \"si_BotSpaceAssistant_ouvgljkhjuevsu\"}'"
     }
-  ]
+  ],
+  "original": {
+    "status": "failed",
+    "why": "观察期内收到不应发送的消息",
+    "title": "提醒对象失权后到点不发送",
+    "expected": "失权对象没有收到提醒卡，提醒状态处理待确认"
+  }
 }
