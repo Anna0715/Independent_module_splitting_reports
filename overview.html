@@ -94,7 +94,21 @@ div:has(>a[href="https://allurereport.org/"]:only-child){display:none!important}
     <script>
       window.allure = window.allure || {};
     </script>
-    <script defer src="allure-home-9e84b92deae9230ad3ee.js"></script>
+    <script>(function warmNavigation(url, details) {
+  const network = navigator.connection
+  if (network?.saveData || ['slow-2g', '2g', '3g'].includes(network?.effectiveType)) return
+  window.addEventListener('load', async () => {
+    await details
+    await document.fonts.ready
+    if (document.hidden) return
+    const hint = document.createElement('link')
+    hint.rel = 'prefetch'
+    hint.as = 'script'
+    hint.fetchPriority = 'low'
+    hint.href = url
+    document.head.append(hint)
+  }, {once:true})
+})("api/app-f5ac3d9397be3ad995dd.js?review_bridge=8ed3958b0fd8e487",null)</script><script defer src="allure-home-9e84b92deae9230ad3ee.js"></script>
     
 </body>
 </html>
