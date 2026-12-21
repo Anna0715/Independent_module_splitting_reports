@@ -1,0 +1,58 @@
+{
+  "status": "通过",
+  "refs": {
+    "tag": "BOT-S01-c7f85265",
+    "task": "task_veop8fofmzau"
+  },
+  "sdk": [
+    {
+      "actor": "自动化_Anna6",
+      "object": "task_veop8fofmzau",
+      "ids": [
+        "3a607d8c00316d7d77d171945b3874fd"
+      ],
+      "kind": "",
+      "at": 1797819440.784032
+    }
+  ],
+  "requests": [
+    {
+      "account": "自动化_Anna3",
+      "at": "2026-12-21T02:17:14.439934+00:00",
+      "request_id": "f19e97de-dc5c-4eb2-9da3-7909a50604d5",
+      "server_id": "f19e97de-dc5c-4eb2-9da3-7909a50604d5",
+      "path": "/api/oa/v1/collabbff/tasks/create",
+      "http": 200,
+      "code": 0,
+      "fields": {
+        "status": 2
+      },
+      "curl": "curl -X POST https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/create -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"user_id\": \"ouvgljaz6g7ns4\", \"tenant_id\": \"T1120BFPA\", \"company_id\": \"orvglfbb9yi5to\", \"title\": \"BOT-S01-c7f85265\", \"status\": 2, \"source_type\": 1, \"priority\": 0, \"owners\": [{\"user_id\": \"ouvgll3yjgj33o\", \"tenant_id\": \"T1120BFPA\", \"company_id\": \"orvglfbb9yi5to\"}], \"cc\": []}'"
+    },
+    {
+      "account": "自动化_Anna3",
+      "at": "2026-12-21T02:17:16.215284+00:00",
+      "request_id": "49eb6105-969b-4db8-9a09-3f6575c66fed",
+      "server_id": "49eb6105-969b-4db8-9a09-3f6575c66fed",
+      "path": "/api/oa/v1/collabbff/tasks/task_veop8fofmzau",
+      "http": 200,
+      "code": 0,
+      "fields": {},
+      "curl": "curl -X GET https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_veop8fofmzau -H \"token: ${TEST_TOKEN}\""
+    },
+    {
+      "account": "自动化_Anna6",
+      "at": "2026-12-21T02:17:20.784291+00:00",
+      "request_id": "ff361168-a046-4b08-a563-621ec229c6bd",
+      "server_id": null,
+      "path": "/notification/list",
+      "http": 200,
+      "code": 0,
+      "fields": {
+        "cursor": 0,
+        "limit": 100
+      },
+      "curl": "curl -X POST https://test-im-api.oa-test.org/notification/list -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"cursor\": 0, \"limit\": 100}'"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "status": "通过",
+  "refs": {
+    "tag": "BOT-A05-9d674d08",
+    "automation": "aut_3e97e1178b674175aa05d3ad54ec6755",
+    "session": "cs_0bcdfd82-5c04-41a6-b2f9-2acff99b43e4",
+    "run": "aur_7960c80548b7237ce5102dab"
+  },
+  "sdk": [
+    {
+      "actor": "自动化_Anna6",
+      "object": "aut_3e97e1178b674175aa05d3ad54ec6755",
+      "ids": [
+        "aur_7960c80548b7237ce5102dab:scheduled_result:assistant_bot"
+      ],
+      "kind": "assistant_session_id",
+      "at": 1797819556.061143
+    }
+  ],
+  "requests": [
+    {
+      "account": "自动化_Anna6",
+      "at": "2026-12-21T02:17:14.444878+00:00",
+      "request_id": "ebe199b1-2c61-487e-a51a-14b0196db28e",
+      "server_id": null,
+      "path": "/chat/automation/create",
+      "http": 200,
+      "code": 0,
+      "fields": {},
+      "curl": "curl -X POST https://test-im-api.oa-test.org/chat/automation/create -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"name\": \"BOT-A05-9d674d08\", \"prompt\": \"请原样返回 BOT-A05-9d674d08\", \"mode\": 1, \"schedule\": {\"icalendar\": \"DTSTART;TZID=Asia/Tokyo:20261221T111900\"}, \"reminderSettings\": {\"channels\": []}}'"
+    },
+    {
+      "account": "自动化_Anna6",
+      "at": "2026-12-21T02:19:16.066001+00:00",
+      "request_id": "62a4babd-82f6-4e57-b6ff-5b9bd1a8cab0",
+      "server_id": null,
+      "path": "/chat/automation/detail",
+      "http": 200,
+      "code": 5,
+      "fields": {
+        "automationId": "aut_3e97e1178b674175aa05d3ad54ec6755"
+      },
+      "curl": "curl -X POST https://test-im-api.oa-test.org/chat/automation/detail -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"automationId\": \"aut_3e97e1178b674175aa05d3ad54ec6755\"}'"
+    },
+    {
+      "account": "自动化_Anna6",
+      "at": "2026-12-21T02:35:50.398282+00:00",
+      "request_id": "55094edc-5bed-42ba-b77e-960cdc38d5cd",
+      "server_id": null,
+      "path": "/chat/automation/detail",
+      "http": 200,
+      "code": 0,
+      "fields": {},
+      "curl": "curl -X POST https://test-im-api.oa-test.org/chat/automation/detail -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"id\": \"aut_3e97e1178b674175aa05d3ad54ec6755\"}'"
+    }
+  ]
+}

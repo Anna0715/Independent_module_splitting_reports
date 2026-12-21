@@ -1,0 +1,93 @@
+{
+  "status": "通过",
+  "refs": {
+    "tag": "BOT-S11-09e28b2a",
+    "task": "task_veos8jbstewk",
+    "due": 1797820500000,
+    "reminder": "urveos8j3oaycx"
+  },
+  "sdk": [
+    {
+      "actor": "自动化_Anna6",
+      "object": "task_veos8jbstewk",
+      "ids": [
+        "758c27a6199313a09e89ed144990296d"
+      ],
+      "kind": "有任务需处理",
+      "at": 1797820509.7995882
+    },
+    {
+      "actor": "自动化_Anna4",
+      "object": "task_veos8jbstewk",
+      "ids": [
+        "58e70c381b19949adf97622dd4b15ea0"
+      ],
+      "kind": "有任务需处理",
+      "at": 1797820521.199936
+    }
+  ],
+  "requests": [
+    {
+      "account": "自动化_Anna3",
+      "at": "2026-12-21T02:29:09.591717+00:00",
+      "request_id": "aa74ef7f-c72a-41ed-a02c-1c9910065559",
+      "server_id": "aa74ef7f-c72a-41ed-a02c-1c9910065559",
+      "path": "/api/oa/v1/collabbff/tasks/create",
+      "http": 200,
+      "code": 0,
+      "fields": {
+        "status": 2
+      },
+      "curl": "curl -X POST https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/create -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"user_id\": \"ouvgljaz6g7ns4\", \"tenant_id\": \"T1120BFPA\", \"company_id\": \"orvglfbb9yi5to\", \"title\": \"BOT-S11-09e28b2a\", \"status\": 2, \"source_type\": 1, \"priority\": 0, \"owners\": [{\"user_id\": \"ouvgll3yjgj33o\", \"tenant_id\": \"T1120BFPA\", \"company_id\": \"orvglfbb9yi5to\"}, {\"user_id\": \"ouvgljkhjuevsu\", \"tenant_id\": \"T1120BFPA\", \"company_id\": \"orvglfbb9yi5to\"}], \"cc\": []}'"
+    },
+    {
+      "account": "自动化_Anna3",
+      "at": "2026-12-21T02:29:10.700924+00:00",
+      "request_id": "8306e801-c8c4-4890-aadc-6bb27fe95a9d",
+      "server_id": "8306e801-c8c4-4890-aadc-6bb27fe95a9d",
+      "path": "/api/oa/v1/collabbff/tasks/task_veos8jbstewk",
+      "http": 200,
+      "code": 0,
+      "fields": {},
+      "curl": "curl -X GET https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_veos8jbstewk -H \"token: ${TEST_TOKEN}\""
+    },
+    {
+      "account": "自动化_Anna3",
+      "at": "2026-12-21T02:29:11.168831+00:00",
+      "request_id": "a3258f22-fe16-4b41-b3c2-dc492aa56386",
+      "server_id": "a3258f22-fe16-4b41-b3c2-dc492aa56386",
+      "path": "/api/oa/v1/collabbff/update-reminders",
+      "http": 200,
+      "code": 0,
+      "fields": {
+        "taskId": "task_veos8jbstewk"
+      },
+      "curl": "curl -X POST https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"taskId\": \"task_veos8jbstewk\", \"source\": 1, \"reminders\": [{\"targetUserIds\": [\"ouvgll3yjgj33o\", \"ouvgljkhjuevsu\"], \"itemKeys\": [], \"completeMode\": 2, \"repeatMode\": 1, \"firstDueAtMs\": 1797820500000, \"note\": \"BOT-S11-09e28b2a\"}]}'"
+    },
+    {
+      "account": "自动化_Anna3",
+      "at": "2026-12-21T02:29:11.626636+00:00",
+      "request_id": "283e5757-7f86-43d4-9d68-185d98715e6a",
+      "server_id": "283e5757-7f86-43d4-9d68-185d98715e6a",
+      "path": "/api/oa/v1/collabbff/tasks/task_veos8jbstewk/update-reminders",
+      "http": 200,
+      "code": 0,
+      "fields": {},
+      "curl": "curl -X GET https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_veos8jbstewk/update-reminders -H \"token: ${TEST_TOKEN}\""
+    },
+    {
+      "account": "自动化_Anna6",
+      "at": "2026-12-21T02:35:23.564277+00:00",
+      "request_id": "57eaf0ce-1efe-450d-8620-ded6169d19e5",
+      "server_id": null,
+      "path": "/notification/list",
+      "http": 200,
+      "code": 0,
+      "fields": {
+        "cursor": 0,
+        "limit": 100
+      },
+      "curl": "curl -X POST https://test-im-api.oa-test.org/notification/list -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"cursor\": 0, \"limit\": 100}'"
+    }
+  ]
+}

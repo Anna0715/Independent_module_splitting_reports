@@ -1,0 +1,67 @@
+{
+  "status": "通过",
+  "refs": {
+    "tag": "BOT-S02-d38bbb5e",
+    "task": "task_veos8jcqnoy2"
+  },
+  "sdk": [
+    {
+      "actor": "自动化_Anna6",
+      "object": "task_veos8jcqnoy2",
+      "ids": [
+        "15dbecdff0c57c0f79b299ea076fbc16"
+      ],
+      "kind": "",
+      "at": 1797820168.0525131
+    },
+    {
+      "actor": "自动化_Anna4",
+      "object": "task_veos8jcqnoy2",
+      "ids": [
+        "6e12e2fabafc5f86c72cc5c784c9f741"
+      ],
+      "kind": "",
+      "at": 1797820177.230386
+    }
+  ],
+  "requests": [
+    {
+      "account": "自动化_Anna3",
+      "at": "2026-12-21T02:29:09.569015+00:00",
+      "request_id": "8ecb2f0f-fb7e-4d48-8251-5f22a3cad29f",
+      "server_id": "8ecb2f0f-fb7e-4d48-8251-5f22a3cad29f",
+      "path": "/api/oa/v1/collabbff/tasks/create",
+      "http": 200,
+      "code": 0,
+      "fields": {
+        "status": 2
+      },
+      "curl": "curl -X POST https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/create -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"user_id\": \"ouvgljaz6g7ns4\", \"tenant_id\": \"T1120BFPA\", \"company_id\": \"orvglfbb9yi5to\", \"title\": \"BOT-S02-d38bbb5e\", \"status\": 2, \"source_type\": 1, \"priority\": 0, \"owners\": [{\"user_id\": \"ouvgll3yjgj33o\", \"tenant_id\": \"T1120BFPA\", \"company_id\": \"orvglfbb9yi5to\"}, {\"user_id\": \"ouvgljkhjuevsu\", \"tenant_id\": \"T1120BFPA\", \"company_id\": \"orvglfbb9yi5to\"}], \"cc\": []}'"
+    },
+    {
+      "account": "自动化_Anna3",
+      "at": "2026-12-21T02:29:10.623104+00:00",
+      "request_id": "e6e13194-0686-4147-97db-713445051ad2",
+      "server_id": "e6e13194-0686-4147-97db-713445051ad2",
+      "path": "/api/oa/v1/collabbff/tasks/task_veos8jcqnoy2",
+      "http": 200,
+      "code": 0,
+      "fields": {},
+      "curl": "curl -X GET https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_veos8jcqnoy2 -H \"token: ${TEST_TOKEN}\""
+    },
+    {
+      "account": "自动化_Anna6",
+      "at": "2026-12-21T02:29:37.231801+00:00",
+      "request_id": "27643af5-5f54-43de-a90c-65df9f4519bf",
+      "server_id": null,
+      "path": "/notification/list",
+      "http": 200,
+      "code": 0,
+      "fields": {
+        "cursor": 0,
+        "limit": 100
+      },
+      "curl": "curl -X POST https://test-im-api.oa-test.org/notification/list -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"cursor\": 0, \"limit\": 100}'"
+    }
+  ]
+}

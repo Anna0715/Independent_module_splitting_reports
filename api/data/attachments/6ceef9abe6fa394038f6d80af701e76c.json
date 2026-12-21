@@ -1,0 +1,147 @@
+{
+  "status": "通过",
+  "refs": {
+    "tag": "BOT-R06-b93105c9",
+    "reports": [
+      "2134835557933518849",
+      "2134835565047058432"
+    ],
+    "notification": "371306517288197122"
+  },
+  "sdk": [
+    {
+      "actor": "自动化_Anna6",
+      "object": "2134835557933518849",
+      "ids": [
+        "c210fe89084d4b240ed4c68a638e2c2b"
+      ],
+      "kind": ""
+    }
+  ],
+  "requests": [
+    {
+      "account": "自动化_Anna3",
+      "at": "2026-12-21T02:17:14.490311+00:00",
+      "request_id": "c0ff7164-cff5-41aa-af49-96f862871e7b",
+      "server_id": null,
+      "path": "/reports/create",
+      "http": 200,
+      "code": 0,
+      "fields": {
+        "category": 1,
+        "status": 0
+      },
+      "curl": "curl -X POST https://test-im-api.oa-test.org/reports/create -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"category\": 1, \"status\": 0, \"content\": {\"type\": \"doc\", \"content\": [{\"type\": \"paragraph\", \"attrs\": {\"indent\": 0, \"textAlign\": null}, \"content\": [{\"type\": \"text\", \"text\": \"今日工作：\", \"marks\": [{\"type\": \"bold\"}]}]}, {\"type\": \"paragraph\", \"attrs\": {\"indent\": 0, \"textAlign\": null}}, {\"type\": \"paragraph\", \"attrs\": {\"indent\": 0, \"textAlign\": null}, \"content\": [{\"type\": \"text\", \"text\": \"明日工作：\", \"marks\": [{\"type\": \"bold\"}]}]}, {\"type\": \"paragraph\", \"attrs\": {\"indent\": 0, \"textAlign\": null}}, {\"type\": \"paragraph\", \"attrs\": {\"indent\": 0, \"textAlign\": null}, \"content\": [{\"type\": \"text\", \"text\": \"需要协调和帮助：\", \"marks\": [{\"type\": \"bold\"}]}]}, {\"type\": \"paragraph\", \"attrs\": {\"indent\": 0, \"textAlign\": null}}]}, \"reportTo\": [{\"userId\": \"ouvgll3yjgj33o\", \"name\": \"自动化_Anna6\"}]}'"
+    },
+    {
+      "account": "自动化_Anna3",
+      "at": "2026-12-21T02:17:15.014678+00:00",
+      "request_id": "4fd08314-6526-4904-95ed-7467176fe832",
+      "server_id": null,
+      "path": "/reports/create",
+      "http": 200,
+      "code": 0,
+      "fields": {
+        "reportId": "2134835557933518849",
+        "category": 1,
+        "status": 1
+      },
+      "curl": "curl -X POST https://test-im-api.oa-test.org/reports/create -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"reportId\": \"2134835557933518849\", \"category\": 1, \"status\": 1, \"title\": \"BOT-R06-b93105c9\", \"content\": {\"type\": \"doc\", \"content\": [{\"type\": \"paragraph\", \"attrs\": {\"indent\": 0, \"textAlign\": null}, \"content\": [{\"type\": \"text\", \"text\": \"BOT-R06-b93105c9 完成通知改造接口核验\"}]}]}, \"reportTo\": [{\"userId\": \"ouvgll3yjgj33o\", \"name\": \"自动化_Anna6\"}], \"ccTo\": [], \"startDate\": 1797778800000}'"
+    },
+    {
+      "account": "自动化_Anna6",
+      "at": "2026-12-21T02:17:15.515911+00:00",
+      "request_id": "dfd14ad1-cd5c-4df6-8c3a-55038792aec0",
+      "server_id": null,
+      "path": "/reports/detail",
+      "http": 200,
+      "code": 0,
+      "fields": {
+        "reportId": "2134835557933518849"
+      },
+      "curl": "curl -X POST https://test-im-api.oa-test.org/reports/detail -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"reportId\": \"2134835557933518849\"}'"
+    },
+    {
+      "account": "自动化_Anna6",
+      "at": "2026-12-21T02:35:50.748600+00:00",
+      "request_id": "9933e885-23e5-4a14-9385-c09f0646589f",
+      "server_id": null,
+      "path": "/notification/list",
+      "http": 200,
+      "code": 0,
+      "fields": {
+        "cursor": 0,
+        "limit": 100
+      },
+      "curl": "curl -X POST https://test-im-api.oa-test.org/notification/list -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"cursor\": 0, \"limit\": 100}'"
+    },
+    {
+      "account": "自动化_Anna6",
+      "at": "2026-12-21T02:35:51.143902+00:00",
+      "request_id": "5cc63830-5eab-4fc7-9d4a-ee0b343513b7",
+      "server_id": null,
+      "path": "/notification/list",
+      "http": 200,
+      "code": 0,
+      "fields": {
+        "cursor": 0,
+        "limit": 100
+      },
+      "curl": "curl -X POST https://test-im-api.oa-test.org/notification/list -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"cursor\": 0, \"limit\": 100}'"
+    },
+    {
+      "account": "自动化_Anna6",
+      "at": "2026-12-21T02:35:51.521635+00:00",
+      "request_id": "38e2fd37-6e4d-4092-b517-154bd683d158",
+      "server_id": null,
+      "path": "/notification/detail",
+      "http": 200,
+      "code": 0,
+      "fields": {
+        "notificationID": "371306517288197122"
+      },
+      "curl": "curl -X POST https://test-im-api.oa-test.org/notification/detail -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"notificationID\": \"371306517288197122\"}'"
+    },
+    {
+      "account": "自动化_Anna6",
+      "at": "2026-12-21T02:35:51.889188+00:00",
+      "request_id": "9f345498-3e45-4cc4-9a54-4a7b7b402ac7",
+      "server_id": null,
+      "path": "/notification/mark_read",
+      "http": 200,
+      "code": 0,
+      "fields": {
+        "notificationIDs": [
+          "371306517288197122"
+        ]
+      },
+      "curl": "curl -X POST https://test-im-api.oa-test.org/notification/mark_read -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"notificationIDs\": [\"371306517288197122\"]}'"
+    },
+    {
+      "account": "自动化_Anna6",
+      "at": "2026-12-21T02:35:52.203713+00:00",
+      "request_id": "352726dd-5598-45ca-8e23-ec2f2c128f8f",
+      "server_id": null,
+      "path": "/notification/detail",
+      "http": 200,
+      "code": 0,
+      "fields": {
+        "notificationID": "371306517288197122"
+      },
+      "curl": "curl -X POST https://test-im-api.oa-test.org/notification/detail -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"notificationID\": \"371306517288197122\"}'"
+    },
+    {
+      "account": "自动化_Anna6",
+      "at": "2026-12-21T02:35:52.561143+00:00",
+      "request_id": "90254892-d9f0-4006-92a0-4776144ef4da",
+      "server_id": null,
+      "path": "/notification/detail",
+      "http": 200,
+      "code": 0,
+      "fields": {
+        "notificationID": "371306523827115064"
+      },
+      "curl": "curl -X POST https://test-im-api.oa-test.org/notification/detail -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"notificationID\": \"371306523827115064\"}'"
+    }
+  ]
+}

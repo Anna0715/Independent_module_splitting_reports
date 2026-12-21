@@ -1,0 +1,69 @@
+{
+  "status": "通过",
+  "refs": {
+    "tag": "BOT-S04-3f53122d",
+    "task": "task_veop8fzhvskn",
+    "comment": "cmtveop8qcu1tv5"
+  },
+  "sdk": [
+    {
+      "actor": "自动化_Anna6",
+      "object": "task_veop8fzhvskn",
+      "ids": [
+        "d06260d8497534a21611fa8dea4f9ac4"
+      ],
+      "kind": "mentioned you|提及|@了你"
+    }
+  ],
+  "requests": [
+    {
+      "account": "自动化_Anna3",
+      "at": "2026-12-21T02:17:14.445832+00:00",
+      "request_id": "845e621a-f99e-45e3-842f-f55c28c41b26",
+      "server_id": "845e621a-f99e-45e3-842f-f55c28c41b26",
+      "path": "/api/oa/v1/collabbff/tasks/create",
+      "http": 200,
+      "code": 0,
+      "fields": {
+        "status": 2
+      },
+      "curl": "curl -X POST https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/create -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"user_id\": \"ouvgljaz6g7ns4\", \"tenant_id\": \"T1120BFPA\", \"company_id\": \"orvglfbb9yi5to\", \"title\": \"BOT-S04-3f53122d\", \"status\": 2, \"source_type\": 1, \"priority\": 0, \"owners\": [{\"user_id\": \"ouvgll3yjgj33o\", \"tenant_id\": \"T1120BFPA\", \"company_id\": \"orvglfbb9yi5to\"}], \"cc\": []}'"
+    },
+    {
+      "account": "自动化_Anna3",
+      "at": "2026-12-21T02:17:16.214245+00:00",
+      "request_id": "637897aa-7e80-4931-81b0-4ddf69e91064",
+      "server_id": "637897aa-7e80-4931-81b0-4ddf69e91064",
+      "path": "/api/oa/v1/collabbff/tasks/task_veop8fzhvskn",
+      "http": 200,
+      "code": 0,
+      "fields": {},
+      "curl": "curl -X GET https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_veop8fzhvskn -H \"token: ${TEST_TOKEN}\""
+    },
+    {
+      "account": "自动化_Anna3",
+      "at": "2026-12-21T02:17:16.744075+00:00",
+      "request_id": "9b28db6d-0c62-4fad-89d6-e76c2b9698e2",
+      "server_id": "9b28db6d-0c62-4fad-89d6-e76c2b9698e2",
+      "path": "/api/oa/v1/collabbff/tasks/task_veop8fzhvskn/comments",
+      "http": 200,
+      "code": 0,
+      "fields": {},
+      "curl": "curl -X POST https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_veop8fzhvskn/comments -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"user_id\": \"ouvgljaz6g7ns4\", \"tenant_id\": \"T1120BFPA\", \"company_id\": \"orvglfbb9yi5to\", \"task_id\": \"task_veop8fzhvskn\", \"content\": \"BOT-S04-3f53122d\", \"blocks\": [{\"mention\": {\"user_id\": \"ouvgll3yjgj33o\", \"name\": \"自动化_Anna6\"}}, {\"text\": {\"text\": \"BOT-S04-3f53122d\"}}]}'"
+    },
+    {
+      "account": "自动化_Anna6",
+      "at": "2026-12-21T02:25:55.458981+00:00",
+      "request_id": "0e2bdfc2-67d7-4a2c-a690-1fb3b929756f",
+      "server_id": null,
+      "path": "/notification/list",
+      "http": 200,
+      "code": 0,
+      "fields": {
+        "cursor": 0,
+        "limit": 100
+      },
+      "curl": "curl -X POST https://test-im-api.oa-test.org/notification/list -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"cursor\": 0, \"limit\": 100}'"
+    }
+  ]
+}

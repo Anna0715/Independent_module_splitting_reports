@@ -1,0 +1,58 @@
+{
+  "status": "通过",
+  "refs": {
+    "tag": "BOT-S03-897ab735",
+    "task": "task_veop8fwjuip0"
+  },
+  "sdk": [
+    {
+      "actor": "自动化_Anna6",
+      "object": "task_veop8fwjuip0",
+      "ids": [
+        "cee08e47ccb243ea2a8c2bfdbf683a4b"
+      ],
+      "kind": "",
+      "at": 1797819440.7759092
+    }
+  ],
+  "requests": [
+    {
+      "account": "自动化_Anna3",
+      "at": "2026-12-21T02:17:14.445909+00:00",
+      "request_id": "938d1632-b339-48f5-8cba-a712c1b47d65",
+      "server_id": "938d1632-b339-48f5-8cba-a712c1b47d65",
+      "path": "/api/oa/v1/collabbff/tasks/create",
+      "http": 200,
+      "code": 0,
+      "fields": {
+        "status": 2
+      },
+      "curl": "curl -X POST https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/create -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"user_id\": \"ouvgljaz6g7ns4\", \"tenant_id\": \"T1120BFPA\", \"company_id\": \"orvglfbb9yi5to\", \"title\": \"BOT-S03-897ab735\", \"status\": 2, \"source_type\": 1, \"priority\": 0, \"owners\": [{\"user_id\": \"ouvgljaz6g7ns4\", \"tenant_id\": \"T1120BFPA\", \"company_id\": \"orvglfbb9yi5to\"}, {\"user_id\": \"ouvgll3yjgj33o\", \"tenant_id\": \"T1120BFPA\", \"company_id\": \"orvglfbb9yi5to\"}], \"cc\": []}'"
+    },
+    {
+      "account": "自动化_Anna3",
+      "at": "2026-12-21T02:17:16.214856+00:00",
+      "request_id": "e3a9ab16-3313-49d0-b978-2124eef957ea",
+      "server_id": "e3a9ab16-3313-49d0-b978-2124eef957ea",
+      "path": "/api/oa/v1/collabbff/tasks/task_veop8fwjuip0",
+      "http": 200,
+      "code": 0,
+      "fields": {},
+      "curl": "curl -X GET https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_veop8fwjuip0 -H \"token: ${TEST_TOKEN}\""
+    },
+    {
+      "account": "自动化_Anna6",
+      "at": "2026-12-21T02:17:20.789529+00:00",
+      "request_id": "e6bf20d2-10ab-424c-8f24-0c6eb8e5d31a",
+      "server_id": null,
+      "path": "/notification/list",
+      "http": 200,
+      "code": 0,
+      "fields": {
+        "cursor": 0,
+        "limit": 100
+      },
+      "curl": "curl -X POST https://test-im-api.oa-test.org/notification/list -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"cursor\": 0, \"limit\": 100}'"
+    }
+  ]
+}
