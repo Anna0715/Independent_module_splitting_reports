@@ -1,29 +1,91 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="report-standard-version" content="2026-12-17.2"><meta name="report-standard-sha256" content="614dd49850e384e57d457f2b30b9e2c0a601575bdc50ce8f4816f12e98e83b8b">
-<title>产品模块拆分测试报告</title><style>body{margin:0;background:#f2f5f7}
-.quick{font:14px/1.55 system-ui,sans-serif;color:#273345;width:min(910px,calc(100% - 32px));margin:auto;padding-bottom:30px}
-.quick *{box-sizing:border-box}
-.quick a{color:#5c4492;text-decoration:none}
-.quick a:hover{text-decoration:underline}
-.quick header,.quick .bar{display:flex;align-items:center;gap:12px;min-height:72px;flex-wrap:wrap;padding:12px 0}
-.quick h1,.quick h2{margin:0;font-size:18px;line-height:1.5;color:#242d3d}
-.quick h1{margin-right:auto}
-.quick .metrics{display:flex;flex-wrap:wrap;gap:12px 20px;margin-top:18px;color:#58667b}
-.quick .metrics span{border-left:3px solid #465368;padding-left:8px;line-height:16px}
-.quick .metrics b{color:#263349;font-variant-numeric:tabular-nums}
-.quick .paper{background:white;border-radius:8px;box-shadow:0 2px 12px #1a344912}
-.quick .summary{display:block;padding:22px;color:#516179}
-.quick .summary:hover{outline:1px solid #8973bf;text-decoration:none}
-.quick small{font-size:13px;color:#526179}
-.quick .open{color:#5e4198;margin-top:18px}
-.quick details{padding:12px 16px;border-top:1px solid #e6eaf0}
-.quick summary{cursor:pointer;display:flex;align-items:baseline;gap:12px}
-.quick summary b{min-width:52px;text-align:right;margin-left:auto}
-.quick summary code{white-space:nowrap;font-size:13px}
-.quick details p{overflow-wrap:anywhere}
-.quick .bar{min-height:0}
-@media(max-width:580px){.quick .metrics{font-size:13px;gap:12px}.quick .summary{padding:16px}.quick header{gap:8px}.quick h1{font-size:16px}.quick summary{flex-wrap:wrap;gap:6px}.quick summary span{order:3;width:100%}.quick details{padding:10px 12px}}
+<!DOCTYPE html>
+<html dir="ltr" lang="en">
+<head>
+    <link rel="preload" as="script" href="allure-home-0d7b0bce650c124629a3.js">
+    <meta charset="utf-8">
+    <title>产品模块拆分测试报告</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg width='32' height='32' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath fill-rule='evenodd' clip-rule='evenodd' d='M22.232 4.662a3.6 3.6 0 0 1 5.09.035c2.855 2.894 4.662 6.885 4.662 11.295a3.6 3.6 0 0 1-7.2 0c0-2.406-.981-4.61-2.587-6.24a3.6 3.6 0 0 1 .035-5.09Z' fill='url(%23a)'/%3E%3Cpath fill-rule='evenodd' clip-rule='evenodd' d='M12.392 3.6a3.6 3.6 0 0 1 3.6-3.6c4.41 0 8.401 1.807 11.296 4.662a3.6 3.6 0 1 1-5.056 5.126C20.602 8.18 18.398 7.2 15.992 7.2a3.6 3.6 0 0 1-3.6-3.6Z' fill='url(%23b)'/%3E%3Cpath fill-rule='evenodd' clip-rule='evenodd' d='M0 15.992C0 7.157 7.157 0 15.992 0a3.6 3.6 0 0 1 0 7.2A8.789 8.789 0 0 0 7.2 15.992c0 2.406.981 4.61 2.588 6.24a3.6 3.6 0 0 1-5.126 5.056C1.807 24.393 0 20.402 0 15.992Z' fill='url(%23c)'/%3E%3Cpath fill-rule='evenodd' clip-rule='evenodd' d='M4.661 22.232a3.6 3.6 0 0 1 5.091-.035c1.63 1.606 3.834 2.587 6.24 2.587a3.6 3.6 0 0 1 0 7.2c-4.41 0-8.401-1.807-11.295-4.661a3.6 3.6 0 0 1-.036-5.091Z' fill='url(%23d)'/%3E%3Cpath fill-rule='evenodd' clip-rule='evenodd' d='M28.384 12.392a3.6 3.6 0 0 1 3.6 3.6c0 8.835-7.157 15.992-15.992 15.992a3.6 3.6 0 0 1 0-7.2 8.789 8.789 0 0 0 8.792-8.792 3.6 3.6 0 0 1 3.6-3.6Z' fill='url(%23e)'/%3E%3Cpath fill-rule='evenodd' clip-rule='evenodd' d='M28.385 12.392a3.6 3.6 0 0 1 3.6 3.6v12.392a3.6 3.6 0 0 1-7.2 0V15.992a3.6 3.6 0 0 1 3.6-3.6Z' fill='url(%23f)'/%3E%3Cg clip-path='url(%23g)'%3E%3Cpath fill-rule='evenodd' clip-rule='evenodd' d='M22.232 4.662a3.6 3.6 0 0 1 5.091.035c2.855 2.894 4.662 6.885 4.662 11.295a3.6 3.6 0 0 1-7.2 0c0-2.406-.982-4.61-2.588-6.24a3.6 3.6 0 0 1 .035-5.09Z' fill='url(%23h)'/%3E%3C/g%3E%3Cdefs%3E%3ClinearGradient id='a' x1='26.4' y1='9.6' x2='28.8' y2='15' gradientUnits='userSpaceOnUse'%3E%3Cstop stop-color='%237E22CE'/%3E%3Cstop offset='1' stop-color='%238B5CF6'/%3E%3C/linearGradient%3E%3ClinearGradient id='b' x1='26.8' y1='9.4' x2='17.8' y2='3.6' gradientUnits='userSpaceOnUse'%3E%3Cstop stop-color='%23EF4444'/%3E%3Cstop offset='1' stop-color='%23DC2626'/%3E%3C/linearGradient%3E%3ClinearGradient id='c' x1='3.6' y1='14' x2='5.4' y2='24.8' gradientUnits='userSpaceOnUse'%3E%3Cstop stop-color='%2322C55E'/%3E%3Cstop offset='1' stop-color='%2315803D'/%3E%3C/linearGradient%3E%3ClinearGradient id='d' x1='4.8' y1='22.2' x2='14.4' y2='29.2' gradientUnits='userSpaceOnUse'%3E%3Cstop stop-color='%2394A3B8'/%3E%3Cstop offset='.958' stop-color='%2364748B'/%3E%3Cstop offset='1' stop-color='%2364748B'/%3E%3C/linearGradient%3E%3ClinearGradient id='e' x1='28.4' y1='22.173' x2='22.188' y2='28.384' gradientUnits='userSpaceOnUse'%3E%3Cstop stop-color='%23D97706'/%3E%3Cstop offset='1' stop-color='%23FBBF24'/%3E%3C/linearGradient%3E%3ClinearGradient id='f' x1='29.2' y1='54.4' x2='30.626' y2='54.256' gradientUnits='userSpaceOnUse'%3E%3Cstop stop-color='%23FBBF24'/%3E%3Cstop offset='1' stop-color='%23FBBF24'/%3E%3C/linearGradient%3E%3ClinearGradient id='h' x1='26.4' y1='9.6' x2='28.8' y2='15' gradientUnits='userSpaceOnUse'%3E%3Cstop stop-color='%237E22CE'/%3E%3Cstop offset='1' stop-color='%238B5CF6'/%3E%3C/linearGradient%3E%3CclipPath id='g'%3E%3Cpath fill='%23fff' transform='translate(24.8 12)' d='M0 0h7.2v8H0z'/%3E%3C/clipPath%3E%3C/defs%3E%3C/svg%3E" />
+    <script>
+      window.reportSummaries = [{"stats":{"total":118,"passed":56,"skipped":62},"status":"passed","newTests":["cfc97674a620d4b53d1e5426cd8fcdca","3ade51bfb9f871f83f7ec7ef46825e8b","2ee9912cbafba849ee342cb6d3c8b85d","6d628fa0cb8c4c582b104fb4628748b7","b0e9b71e3b48c161f40f99100daf1ad6","aff9e13add98043e0046a8a9be2366b4","34539516542e0acea325f831e30bb404","c6238191430617ed4d5c6e05e0039205","4059421159392b753f45bc415e4ef24d","0e35f538e80db822d0189e6cee0dc090","a8629f1488bc64739dfe719f4c8a9ed3","de42eca75043004cf765bc247ec05c21","0fc53e635f8db00830188580cb8c76cf","a2fd2d6f87888f7b723fa96d1b230d6f","45e60304f912ec5989aa6161807fcd6f","97ac405a09aec5b759ef907d1e6126e4","10dae7ed27e247290115d1a2385a6b50","938a4d3d2a614ac61dfba9bbf8304cdd","f78728a6a653ad1b70abf676f4bbbd66","9a620c3e08a84f8e6be38130f0846d39","4d5808195723975054471b87c5ca20cf","7e02d528910b1e07898cfe37f6d97d01","290048a2189b0ee93d63250c0a48bba1","9ab9b3f7416fb7c532ee8cb432b5dd6e","e331925936bab602ce9c1908220c37c7","df630bb7509c499d12497d350b4d0233","dd1f69979ba2d226b84d2724e414fe52","156a01d7bb2eb0f0e2b72bc37830ee82","acaacceb437ce1058fbdc8bffa580fb8","0a4072323bc5fac2d8226bd343fee2e4","6169437552bd3c83bc8b054ccb6db7e2","26e4607d0b9eb6bf4747de494b44c4be","22711cfb1a0a9124182f6bbeb06cb4a5","00567eefe1f0eede75721509ea6569da","c98b04602f5107a3621751673b396400","25ed8b0b67a0c1a88c3ddbda28bea0ab","ea2419c3be6f4d7eda5d380a9dd21ee0","c894472f2536dc8301c89d4b490c7bf3","2d54f2a7fe649fd2b563a581d4da34d2","fbbfedd4f2d55df35dedb04064940abd","651c2ba6b19b2ea3174b74ad7255fce1","93062a3c858dacadae2c49be8ac2d6ad","d9b138d7b3e6f0ebdd667ae229afd731","114ea08a0f96f9c2a270e9140934acc6","1c084c69b8038f968cbe1367b04d8989","d0e31cc0e424f0c91e280775b5a7cf40","852d3cc560baf33670fd4dd993531a86","c95cfaba50101afde26cae6ba305d908","29c32f2f13f2afa97d56568c8f2d3e5f","1c68408a56ad773806c251570ae7577d","3b78234246e22a8d3c210f02b6b94060","a9e7ee7df707f561f6f89cb9300ec511","ef729ce20a49994a50d968bfd16cfb2d","72ae9e8bc7fe94a5677e7313d1dfed93","ae0ed4de5a19f52393840a901b7a7a40","533d945fe51b3027277b8e2aea7919a4","053f835fb6053259f5fccc86a637675c","a5d3182072f3ee693305a194b5c68e47","347a5bdc6fd4070baafd090b577c3d94","bdefbe9682f8b4638f35271e6141ebfb","8c5acfa2b3ebe2e05f26e5a37f311a2a","76f2c3016fa767d71b67266cf6290da5","e4e66dfa3422d8849250b1074bf1becf","4529a13a83179cc31e0b2b407c391c12","7bd957b4e66bf3e0dbe8cbe5f8a352e4","a6c5efe6a7411aace4faa050217b07ab","7d5016af3fe64f290037bc5de60adfd2","90b449d227a3d5e57f3ec94d648715d0","dd2c142d5e633441b5b37a423a13e13d","350e32e20eac633a40ca5a08cbf58d02","b399bebd353b66e5289aaf81302ea9b9","291cc3c24abe1c3cdcfb26dd227d65fa","2183c2740f871d3b00577f9a5e942395","e6a7ebc50f1de805717a07903cb75b89","448a236e526df698756601e25aa28063","e83948d88c638da96fe7cfb60638aae7","23fe0661bc256bdd4dd4957f9be794f3","0880dfc09e833725fd0c2f6be12f75e4","71911140bb84fab3c13c0de2fe308798","565ed61da2a66011c3bfe745e7a4cf8d","de6b8beb3bd3c816d4fd9628930f8359","84b9c83b492fb17abcd3bd07cb442599","2548d7b4fca48e4f4cd33131c7a2d4dc","ff8b5f2bf3e2985bf14fc6e5b1d1a97a","57a7bc38c94199103ebf1bd137751c94","7cebf2d8063718321ade2d6a7f737154","02fcc01f94e0dfa71bf6fb4b9eeddef1","8b748f88c42ce7295c1913cb85a46386","44269d22d2ef3ecac9caed694af21b08","3e72d1780356625f84a6981b1919113e","e6bae91e3d398571dcc25139dfb8e376","3dcca759f9ee69a5e55805a20245dc18","9735d08a7403d35e16353c153e154bf3","a84530446e89820989ecb46e00c42704","1697c4a4a2c58f68d4b30deca488bc63","5eb7f817a34f5e2b17eb805aa2957289","32421637ca076c6582c5ed1837a11520","856c45a39c8d2c8782a0cec628f73ffc","23c8253f6a5226e8c420873ca13e2192","5a4154e8bb14f384ccaea8547b13cdea","54859c891b7726c8a63dd829ac456350","ecaaed99b24f4f970094fe1b75f24f25","2a72e219032fcb7eae28e5cdac6b6de5","2edcab8707dea1fb1956c79e339d1ea7","7af1350f6b811a3a0be22304958b48a6","720de62634e1712f2622be27e47bb794","e501d5fe3faff92cecb0b6c400a7ae30","4f9cd1a3b808acefa2ad19cee88cfc63","b65d09b5ab3da6cd82ddaa300332d844","6b255fea89c3ed96df05858b9ed9fb1b","83af87e93570feac6842b86e2ce84fc6","bb4f7d9ecf8b9b5e88fcd2889efe1626","aa1d66a69688c8ed876cff0b0eea2b7f","f64314251348a999e9f5a10ea5670dfc","f07fc0e450ea30a918dc0213baec67df","56c41dbb246c9aec5db3bcca65876aa0","c85af90dbd68a6122304c88afc1deaa2","cac88d425ef063dbcb943a9c3bab0fa8"],"flakyTests":[],"retryTests":[],"checks":[],"name":"通知模块（空间任务、汇报、AI助手）","duration":4285668,"createdAt":1797830282939,"filtered":true,"plugin":"Awesome","meta":{"reportId":"56193154-b1d4-4204-ba4c-88507aba0d98","singleFile":false,"withTestResultsLinks":true},"pluginId":"api","pullRequestHref":"","jobHref":"","href":"api/"}];
+    </script>
+<!-- space-report-title:start -->
+<style>
+[data-space-report-brand]{display:flex!important;align-items:center;justify-content:flex-start!important;gap:12px;min-width:0;width:auto!important;height:auto!important;max-width:none;flex:1 1 auto;margin-right:auto}
+[data-space-report-brand]>svg{flex-shrink:0}
+[data-space-report-home-title]{margin:0;font-family:inherit;font-size:18px;font-weight:650;line-height:1.4;color:inherit;white-space:nowrap}
+@media(max-width:600px){[data-space-report-brand]{gap:8px;margin-right:8px}[data-space-report-home-title]{font-size:14px;line-height:1.35;white-space:normal}}
 </style>
-<link rel="stylesheet" media="print" onload="this.media='all'" href="review/review.css?v=bbe0d3555c9e168a"><script type="module" src="review/review.js?v=bbe0d3555c9e168a" data-review-panel="api" data-review-home="true"></script></head><body><main id="quick-home" class="quick">
-<header><h1>产品模块拆分测试报告</h1><a href="overview.html">完整概览</a></header>
-<a class="paper summary" data-testid="summary-report-card" href="api/index.html">
-<small>TEST · API</small><h2>通知模块（空间任务、汇报、AI助手）</h2><div class="metrics"><span>总计 <b>118</b></span><span style="border-color:#d92d32">失败 <b>0</b></span><span style="border-color:#188346">通过 <b>56</b></span><span style="border-color:#a56305">待复核 <b>19</b></span><span style="border-color:#64748b">阻塞 <b>43</b></span></div><div class="open">查看用例 →</div></a></main></body></html>
+<script>
+(()=>{
+ const title="产品模块拆分测试报告";
+ function mount(){
+  const brand=document.querySelector('header>[class*="report-logo__"]');
+  if(!brand)return;
+  if(!brand.hasAttribute('data-space-report-brand'))brand.setAttribute('data-space-report-brand','');
+  let heading=brand.querySelector('[data-space-report-home-title]');
+  if(!heading){heading=document.createElement('h1');heading.setAttribute('data-space-report-home-title','');heading.textContent=title;brand.append(heading);}
+  else if(heading.textContent!==title)heading.textContent=title;
+  if(document.title!==title)document.title=title;
+ }
+ new MutationObserver(mount).observe(document.documentElement,{childList:true,subtree:true});
+ mount();
+})();
+</script>
+<!-- space-report-title:end -->
+<style>
+   @media(max-width:600px){header,main,main>*,[data-testid="summary-report-card"]{min-width:0!important;box-sizing:border-box;max-width:100%!important}
+   [data-testid="summary-report-card"] *{min-width:0;overflow-wrap:anywhere}
+   a[class*="styles_wrapper__"]{width:calc(100vw - 40px)!important;min-width:0!important;max-width:100%!important;box-sizing:border-box!important}
+   main{padding-inline:8px!important}header{flex-wrap:wrap}}
+   </style><script>
+   addEventListener('DOMContentLoaded',()=>{
+     function sync(){
+       const card=document.querySelector('[data-testid="summary-report-card"]')||document.querySelector('main')
+       if(!card)return
+       const walk=document.createTreeWalker(card,NodeFilter.SHOW_TEXT)
+       const label={Total:'总计',Passed:'通过',Failed:'失败',Skipped:'待复核',跳过:'待复核',passed:'通过',失败:'失败'}
+       for(let t=walk.nextNode();t;t=walk.nextNode()){
+         const key=t.data.trim()
+         if(Object.hasOwn(label,key)&&label[key]!==key)t.data=t.data.replace(key,label[key])
+       }
+     }
+     new MutationObserver(sync).observe(document.body,{subtree:true,childList:true})
+     sync()
+   })
+   </script><meta name="robots" content="noindex,nofollow"><style>/* Hide report-header run/CI metadata without changing underlying test results. */
+[data-testid="report-data"],
+[data-testid="git-info"],
+[data-testid="ci-info"],
+[data-testid="summary-report-card"] time,
+[data-testid="summary-report-card"] [class*="styles_reportStatus__"] > span {
+  display: none !important;
+}
+/* report-branding:start */
+/* Hide the native Allure attribution, including its logo and empty wrapper. */
+a[href="https://allurereport.org"],
+a[href="https://allurereport.org/"]{display:none!important}
+div:has(>a[href="https://allurereport.org"]:only-child),
+div:has(>a[href="https://allurereport.org/"]:only-child){display:none!important}
+/* report-branding:end */
+</style><!-- shared-review-entry:start --><link rel="stylesheet" href="review/review.css?v=bbe0d3555c9e168a"><script type="module" src="review/review.js?v=bbe0d3555c9e168a" data-review-panel="api" data-review-home="true"></script><!-- shared-review-entry:end --><meta name="report-standard-version" content="2026-12-17.2"><meta name="report-standard-sha256" content="614dd49850e384e57d457f2b30b9e2c0a601575bdc50ce8f4816f12e98e83b8b"><script>try{if(localStorage.getItem('currentLocale')===null)localStorage.setItem('currentLocale','zh')}catch{}</script></head>
+<body>
+    <div id="app"></div>
+    
+    <script>
+      const url = new URL(window.location.href);
+      url.search = "";
+      url.hash = "";
+      const baseEl = document.createElement("base");
+      
+      baseEl.href = url.toString();
+      
+      window.document.head.appendChild(baseEl);
+    </script>
+  
+    <script>
+      window.allure = window.allure || {};
+    </script>
+    <script   src="allure-home-0d7b0bce650c124629a3.js"></script>
+    
+</body>
+</html>
