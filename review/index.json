@@ -2,12 +2,12 @@
   {
     "panel": "api",
     "identity": {
-      "report_id": "review-a458eb2b13bf5e7fa0c69bf4",
-      "run_id": "independent-splitting-test-api-notification-api-1c777c9d9f5bf18e84a1",
+      "report_id": "review-47ed91e3630e0754f0dea7a3",
+      "run_id": "independent-splitting-test-api-notification-api-e676bf497a457c3df1a5",
       "environment": "test",
-      "source_digest": "1c777c9d9f5bf18e84a1e1df56a8214800f0049185048df80bd92a9b9034df2f"
+      "source_digest": "e676bf497a457c3df1a5730dab9e453d7b912652768c72f00f324cb0cad9c5c1"
     },
-    "cases": 35,
+    "cases": 118,
     "file": "api.json",
     "standard_version": "2026-12-17.2",
     "reference_style_sha256": "641dc67ebdfb9cee362fc04d6a2e2ba13973b823e5c2b234cde90b0fb55e2176"

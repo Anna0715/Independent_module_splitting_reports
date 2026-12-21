@@ -1,57 +1,69 @@
 {
-  "status": "通过",
+  "status": "失败",
   "refs": {
-    "tag": "BOT-A04-6d9c18c5",
-    "automation": "aut_9a19d349e6734fb0a5e93a2a4293a84d",
-    "session": "cs_106124f2-809e-4015-a324-eb3e4ec2feb3",
-    "run": "aur_4a913f1217fe8c01e989ce3d"
+    "tag": "BOT-A04-c231748a",
+    "automation": "aut_89ae011143f24bdcb4c5cd8a9ca6229f",
+    "session": "cs_2b78b92d-048e-4caf-80b7-b6c2f930034b",
+    "run": "aur_e7ead533de927064cbd43a1c"
   },
   "sdk": [
     {
       "actor": "自动化_Anna6",
-      "object": "aut_9a19d349e6734fb0a5e93a2a4293a84d",
+      "object": "aut_89ae011143f24bdcb4c5cd8a9ca6229f",
       "ids": [
-        "aur_4a913f1217fe8c01e989ce3d:scheduled_result:assistant_bot"
+        "aur_e7ead533de927064cbd43a1c:scheduled_result:assistant_bot"
       ],
-      "kind": "assistant_session_id",
-      "at": 1797819558.078648
+      "kind": "result",
+      "at": 1797826209762,
+      "sender": "BotAIAssistant"
     }
   ],
   "requests": [
     {
       "account": "自动化_Anna6",
-      "at": "2026-12-21T02:17:14.426931+00:00",
-      "request_id": "81dc0bd2-1c32-4e3c-afd7-80ad92b90a8f",
+      "at": "2026-12-21T04:08:08.178330+00:00",
+      "request_id": "7a71207c-bcc5-4baa-80cb-38d424e81769",
       "server_id": null,
       "path": "/chat/automation/create",
       "http": 200,
       "code": 0,
       "fields": {},
-      "curl": "curl -X POST https://test-im-api.oa-test.org/chat/automation/create -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"name\": \"BOT-A04-6d9c18c5\", \"prompt\": \"请原样返回 BOT-A04-6d9c18c5\", \"mode\": 1, \"schedule\": {\"icalendar\": \"DTSTART;TZID=Asia/Tokyo:20261221T111900\"}, \"reminderSettings\": {\"channels\": [\"APP_POPUP\"]}}'"
+      "curl": "curl -X POST https://test-im-api.oa-test.org/chat/automation/create -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"name\": \"BOT-A04-c231748a\", \"prompt\": \"请原样返回 BOT-A04-c231748a\", \"mode\": 1, \"schedule\": {\"icalendar\": \"DTSTART;TZID=Asia/Tokyo:20261221T131000\"}, \"reminderSettings\": {\"channels\": [\"APP_POPUP\"]}}'"
     },
     {
       "account": "自动化_Anna6",
-      "at": "2026-12-21T02:19:18.078812+00:00",
-      "request_id": "e0540b6a-09f3-4b21-8098-916e27a9957e",
+      "at": "2026-12-21T04:10:11.133790+00:00",
+      "request_id": "9fa9d695-1ba8-4974-a154-a86dbcaae849",
       "server_id": null,
-      "path": "/chat/automation/detail",
+      "path": "/msg/get_message_by_client_msg_id",
       "http": 200,
-      "code": 5,
-      "fields": {
-        "automationId": "aut_9a19d349e6734fb0a5e93a2a4293a84d"
-      },
-      "curl": "curl -X POST https://test-im-api.oa-test.org/chat/automation/detail -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"automationId\": \"aut_9a19d349e6734fb0a5e93a2a4293a84d\"}'"
+      "code": 0,
+      "fields": {},
+      "curl": "curl -X POST https://test-im-api.oa-test.org/msg/get_message_by_client_msg_id -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"clientMsgID\": \"aur_e7ead533de927064cbd43a1c:scheduled_result:assistant_bot\", \"conversationID\": \"si_BotAIAssistant_ouvgll3yjgj33o\"}'"
     },
     {
       "account": "自动化_Anna6",
-      "at": "2026-12-21T02:35:50.400663+00:00",
-      "request_id": "0a1d0b03-caf2-44b9-aa29-7aadf51c681a",
+      "at": "2026-12-21T04:10:42.172683+00:00",
+      "request_id": "8cad8e3b-3644-4e81-b21e-71af68131d2b",
       "server_id": null,
       "path": "/chat/automation/detail",
       "http": 200,
       "code": 0,
       "fields": {},
-      "curl": "curl -X POST https://test-im-api.oa-test.org/chat/automation/detail -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"id\": \"aut_9a19d349e6734fb0a5e93a2a4293a84d\"}'"
+      "curl": "curl -X POST https://test-im-api.oa-test.org/chat/automation/detail -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"id\": \"aut_89ae011143f24bdcb4c5cd8a9ca6229f\"}'"
+    },
+    {
+      "account": "自动化_Anna6",
+      "at": "2026-12-21T04:10:43.116869+00:00",
+      "request_id": "5e3db7c2-f18d-4cb4-b458-452d9f20c130",
+      "server_id": null,
+      "path": "/chat/assistant/session/detail",
+      "http": 200,
+      "code": 0,
+      "fields": {
+        "limit": 100
+      },
+      "curl": "curl -X POST https://test-im-api.oa-test.org/chat/assistant/session/detail -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"tenantId\": \"T1120BFPA\", \"sessionId\": \"cs_2b78b92d-048e-4caf-80b7-b6c2f930034b\", \"limit\": 100}'"
     }
   ]
 }

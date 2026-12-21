@@ -1,0 +1,181 @@
+{
+  "status": "失败",
+  "refs": {
+    "tag": "BOT-S56-5a5953b6",
+    "task": "task_vepjbtdlcczp",
+    "reminder": "urvepjc1d2onvn",
+    "due": 1797826800000
+  },
+  "sdk": [],
+  "requests": [
+    {
+      "account": "自动化_Anna3",
+      "at": "2026-12-21T04:16:35.929047+00:00",
+      "request_id": "35787571-8442-4764-9ca3-3017af450471",
+      "server_id": "35787571-8442-4764-9ca3-3017af450471",
+      "path": "/api/oa/v1/collabbff/tasks/create",
+      "http": 200,
+      "code": 0,
+      "fields": {
+        "status": 2
+      },
+      "curl": "curl -X POST https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/create -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"user_id\": \"ouvgljaz6g7ns4\", \"tenant_id\": \"T1120BFPA\", \"company_id\": \"orvglfbb9yi5to\", \"title\": \"BOT-S56-5a5953b6\", \"status\": 2, \"source_type\": 1, \"priority\": 0, \"owners\": [{\"user_id\": \"ouvgll3yjgj33o\", \"tenant_id\": \"T1120BFPA\", \"company_id\": \"orvglfbb9yi5to\"}], \"cc\": []}'"
+    },
+    {
+      "account": "自动化_Anna3",
+      "at": "2026-12-21T04:16:37.042008+00:00",
+      "request_id": "4e8d3faa-f3fc-4ec5-8768-e20340f1d4ce",
+      "server_id": "4e8d3faa-f3fc-4ec5-8768-e20340f1d4ce",
+      "path": "/api/oa/v1/collabbff/tasks/task_vepjbtdlcczp",
+      "http": 200,
+      "code": 0,
+      "fields": {},
+      "curl": "curl -X GET https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vepjbtdlcczp -H \"token: ${TEST_TOKEN}\""
+    },
+    {
+      "account": "自动化_Anna3",
+      "at": "2026-12-21T04:16:38.022342+00:00",
+      "request_id": "5a80e980-165c-4efa-bde1-3af84d8b9664",
+      "server_id": "5a80e980-165c-4efa-bde1-3af84d8b9664",
+      "path": "/api/oa/v1/collabbff/update-reminders",
+      "http": 200,
+      "code": 0,
+      "fields": {
+        "taskId": "task_vepjbtdlcczp"
+      },
+      "curl": "curl -X POST https://test-saas-api.oa-test.org/api/oa/v1/collabbff/update-reminders -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"taskId\": \"task_vepjbtdlcczp\", \"source\": 1, \"reminders\": [{\"targetUserIds\": [\"ouvgll3yjgj33o\"], \"itemKeys\": [\"comment\"], \"completeMode\": 2, \"repeatMode\": 1, \"firstDueAtMs\": 1797826800000, \"note\": \"BOT-S56-5a5953b6\"}]}'"
+    },
+    {
+      "account": "自动化_Anna3",
+      "at": "2026-12-21T04:16:39.098071+00:00",
+      "request_id": "e68b8b6c-f6af-4964-8421-bb9089082c0c",
+      "server_id": "e68b8b6c-f6af-4964-8421-bb9089082c0c",
+      "path": "/api/oa/v1/collabbff/tasks/task_vepjbtdlcczp/update-reminders",
+      "http": 200,
+      "code": 0,
+      "fields": {},
+      "curl": "curl -X GET https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vepjbtdlcczp/update-reminders -H \"token: ${TEST_TOKEN}\""
+    },
+    {
+      "account": "自动化_Anna3",
+      "at": "2026-12-21T04:16:40.101007+00:00",
+      "request_id": "e104a1ce-aba2-4160-913d-ee389b232fcc",
+      "server_id": "e104a1ce-aba2-4160-913d-ee389b232fcc",
+      "path": "/api/oa/v1/collabbff/tasks/task_vepjbtdlcczp",
+      "http": 200,
+      "code": 0,
+      "fields": {},
+      "curl": "curl -X PATCH https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vepjbtdlcczp -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"user_id\": \"ouvgljaz6g7ns4\", \"tenant_id\": \"T1120BFPA\", \"company_id\": \"orvglfbb9yi5to\", \"task_id\": \"task_vepjbtdlcczp\", \"replace_members\": true, \"owners\": [{\"user_id\": \"ouvgljkhjuevsu\", \"tenant_id\": \"T1120BFPA\", \"company_id\": \"orvglfbb9yi5to\"}]}'"
+    },
+    {
+      "account": "自动化_Anna6",
+      "at": "2026-12-21T04:16:41.410562+00:00",
+      "request_id": "1ad917c7-29e8-4ad6-952a-d7fac99363f1",
+      "server_id": "1ad917c7-29e8-4ad6-952a-d7fac99363f1",
+      "path": "/api/oa/v1/collabbff/tasks/task_vepjbtdlcczp",
+      "http": 200,
+      "code": 2001022,
+      "fields": {},
+      "curl": "curl -X GET https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vepjbtdlcczp -H \"token: ${TEST_TOKEN}\""
+    },
+    {
+      "account": "自动化_Anna3",
+      "at": "2026-12-21T04:22:30.041939+00:00",
+      "request_id": "b0c66959-0fff-4812-a417-45a39fcd2b77",
+      "server_id": null,
+      "path": "/msg/get_message_by_client_msg_id",
+      "http": 200,
+      "code": 0,
+      "fields": {},
+      "curl": "curl -X POST https://test-im-api.oa-test.org/msg/get_message_by_client_msg_id -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"clientMsgID\": \"cd56a8ab4ac93f8a495379fe06abcd5e\", \"conversationID\": \"si_BotSpaceAssistant_ouvgljaz6g7ns4\"}'"
+    },
+    {
+      "account": "自动化_Anna3",
+      "at": "2026-12-21T04:22:31.104974+00:00",
+      "request_id": "cf19683f-34d3-4ca8-8731-9e1eac38814c",
+      "server_id": null,
+      "path": "/msg/get_message_by_client_msg_id",
+      "http": 200,
+      "code": 0,
+      "fields": {},
+      "curl": "curl -X POST https://test-im-api.oa-test.org/msg/get_message_by_client_msg_id -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"clientMsgID\": \"5bd89f8598e2cb32c515b3cabdae3085\", \"conversationID\": \"si_BotSpaceAssistant_ouvgljaz6g7ns4\"}'"
+    },
+    {
+      "account": "自动化_Anna6",
+      "at": "2026-12-21T04:22:32.159070+00:00",
+      "request_id": "fcfde0d2-917d-48fa-80d1-ab5ca062d6d3",
+      "server_id": null,
+      "path": "/msg/get_message_by_client_msg_id",
+      "http": 200,
+      "code": 0,
+      "fields": {},
+      "curl": "curl -X POST https://test-im-api.oa-test.org/msg/get_message_by_client_msg_id -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"clientMsgID\": \"629e6c8a81aa40d0c5eb72ab2b98b986\", \"conversationID\": \"si_BotSpaceAssistant_ouvgll3yjgj33o\"}'"
+    },
+    {
+      "account": "自动化_Anna6",
+      "at": "2026-12-21T04:22:33.197824+00:00",
+      "request_id": "1f42b78c-7933-4a02-80b4-585f236fc0a6",
+      "server_id": null,
+      "path": "/msg/get_message_by_client_msg_id",
+      "http": 200,
+      "code": 0,
+      "fields": {},
+      "curl": "curl -X POST https://test-im-api.oa-test.org/msg/get_message_by_client_msg_id -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"clientMsgID\": \"1971ab6d21a4d849a4ba1eeb9917f0bf\", \"conversationID\": \"si_BotSpaceAssistant_ouvgll3yjgj33o\"}'"
+    },
+    {
+      "account": "自动化_Anna6",
+      "at": "2026-12-21T04:22:34.246336+00:00",
+      "request_id": "d8aeab53-f24f-43e0-a18a-8f3caf0f3ccf",
+      "server_id": null,
+      "path": "/msg/get_message_by_client_msg_id",
+      "http": 200,
+      "code": 0,
+      "fields": {},
+      "curl": "curl -X POST https://test-im-api.oa-test.org/msg/get_message_by_client_msg_id -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"clientMsgID\": \"54840a5ad87116cb956c52217257a760\", \"conversationID\": \"si_BotSpaceAssistant_ouvgll3yjgj33o\"}'"
+    },
+    {
+      "account": "自动化_Anna6",
+      "at": "2026-12-21T04:22:35.294689+00:00",
+      "request_id": "8b98a50f-cb68-41a4-b5fe-d847ef6c384c",
+      "server_id": null,
+      "path": "/msg/get_message_by_client_msg_id",
+      "http": 200,
+      "code": 0,
+      "fields": {},
+      "curl": "curl -X POST https://test-im-api.oa-test.org/msg/get_message_by_client_msg_id -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"clientMsgID\": \"1e46c34d7bc3ef10f50c28fac2f11720\", \"conversationID\": \"si_BotSpaceAssistant_ouvgll3yjgj33o\"}'"
+    },
+    {
+      "account": "自动化_Anna6",
+      "at": "2026-12-21T04:22:36.343819+00:00",
+      "request_id": "b1ac2426-e266-43f5-a657-3e97aa57b163",
+      "server_id": null,
+      "path": "/msg/get_message_by_client_msg_id",
+      "http": 200,
+      "code": 0,
+      "fields": {},
+      "curl": "curl -X POST https://test-im-api.oa-test.org/msg/get_message_by_client_msg_id -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"clientMsgID\": \"eb6ecc740a4006aea4a68fd0bca08e93\", \"conversationID\": \"si_BotSpaceAssistant_ouvgll3yjgj33o\"}'"
+    },
+    {
+      "account": "自动化_Anna4",
+      "at": "2026-12-21T04:22:37.410397+00:00",
+      "request_id": "84f2aea9-fb89-4885-b839-8a6e7188db5c",
+      "server_id": null,
+      "path": "/msg/get_message_by_client_msg_id",
+      "http": 200,
+      "code": 0,
+      "fields": {},
+      "curl": "curl -X POST https://test-im-api.oa-test.org/msg/get_message_by_client_msg_id -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"clientMsgID\": \"10a1999b189517ac04be068935ffc58e\", \"conversationID\": \"si_BotSpaceAssistant_ouvgljkhjuevsu\"}'"
+    },
+    {
+      "account": "自动化_Anna4",
+      "at": "2026-12-21T04:22:39.001452+00:00",
+      "request_id": "aec9d158-9f2e-4681-8d45-b465ef011b29",
+      "server_id": null,
+      "path": "/msg/get_message_by_client_msg_id",
+      "http": 200,
+      "code": 0,
+      "fields": {},
+      "curl": "curl -X POST https://test-im-api.oa-test.org/msg/get_message_by_client_msg_id -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"clientMsgID\": \"07f41fb748929fe5e614081a2d89c71a\", \"conversationID\": \"si_BotSpaceAssistant_ouvgljkhjuevsu\"}'"
+    }
+  ]
+}

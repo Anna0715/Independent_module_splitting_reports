@@ -1,28 +1,29 @@
 {
   "status": "通过",
   "refs": {
-    "tag": "BOT-R01-76822f5c",
+    "tag": "BOT-R01-5787be62",
     "reports": [
-      "2134835557803495424",
-      "2134835557803495424"
+      "2134867125125255168"
     ],
-    "notification": "371306516570970064"
+    "notification": "371338087688574619"
   },
   "sdk": [
     {
       "actor": "自动化_Anna6",
-      "object": "2134835557803495424",
+      "object": "2134867125125255168",
       "ids": [
-        "3c6130b1146be11d0815b7822b981097"
+        "7ffd8dc8c565b2db4840fbcd3ed061c0"
       ],
-      "kind": ""
+      "kind": "1",
+      "at": 1797826962595,
+      "sender": "BotReportAssistant"
     }
   ],
   "requests": [
     {
       "account": "自动化_Anna3",
-      "at": "2026-12-21T02:17:14.479601+00:00",
-      "request_id": "786be730-e519-4582-848d-f804232d4426",
+      "at": "2026-12-21T04:22:40.054248+00:00",
+      "request_id": "fe56c6e6-e20c-4332-a3e2-0a45a2c5c1bc",
       "server_id": null,
       "path": "/reports/create",
       "http": 200,
@@ -35,49 +36,75 @@
     },
     {
       "account": "自动化_Anna3",
-      "at": "2026-12-21T02:17:14.949644+00:00",
-      "request_id": "542eaa00-2025-421b-b1c4-fb112236183f",
+      "at": "2026-12-21T04:22:41.299753+00:00",
+      "request_id": "459936d1-508e-4eab-8f21-26c06ed1ce90",
       "server_id": null,
       "path": "/reports/create",
       "http": 200,
       "code": 0,
       "fields": {
-        "reportId": "2134835557803495424",
+        "reportId": "2134867125125255168",
         "category": 1,
         "status": 1
       },
-      "curl": "curl -X POST https://test-im-api.oa-test.org/reports/create -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"reportId\": \"2134835557803495424\", \"category\": 1, \"status\": 1, \"title\": \"BOT-R01-76822f5c\", \"content\": {\"type\": \"doc\", \"content\": [{\"type\": \"paragraph\", \"attrs\": {\"indent\": 0, \"textAlign\": null}, \"content\": [{\"type\": \"text\", \"text\": \"BOT-R01-76822f5c 完成通知改造接口核验\"}]}]}, \"reportTo\": [{\"userId\": \"ouvgll3yjgj33o\", \"name\": \"自动化_Anna6\"}], \"ccTo\": [], \"startDate\": 1797778800000}'"
+      "curl": "curl -X POST https://test-im-api.oa-test.org/reports/create -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"reportId\": \"2134867125125255168\", \"category\": 1, \"status\": 1, \"title\": \"BOT-R01-5787be62\", \"content\": {\"type\": \"doc\", \"content\": [{\"type\": \"paragraph\", \"attrs\": {\"indent\": 0, \"textAlign\": null}, \"content\": [{\"type\": \"text\", \"text\": \"BOT-R01-5787be62 完成通知改造接口核验\"}]}]}, \"reportTo\": [{\"userId\": \"ouvgll3yjgj33o\", \"name\": \"自动化_Anna6\"}], \"ccTo\": [], \"startDate\": 1797778800000}'"
     },
     {
       "account": "自动化_Anna6",
-      "at": "2026-12-21T02:17:15.360847+00:00",
-      "request_id": "a3cca966-5bce-4c8c-b55e-d3ebdafdf3f0",
+      "at": "2026-12-21T04:22:42.387812+00:00",
+      "request_id": "c5084379-0efa-450d-a88f-b78a43d9712c",
       "server_id": null,
       "path": "/reports/detail",
       "http": 200,
       "code": 0,
       "fields": {
-        "reportId": "2134835557803495424"
+        "reportId": "2134867125125255168"
       },
-      "curl": "curl -X POST https://test-im-api.oa-test.org/reports/detail -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"reportId\": \"2134835557803495424\"}'"
+      "curl": "curl -X POST https://test-im-api.oa-test.org/reports/detail -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"reportId\": \"2134867125125255168\"}'"
     },
     {
       "account": "自动化_Anna6",
-      "at": "2026-12-21T02:25:56.003818+00:00",
-      "request_id": "b4b2f431-8a66-4ab0-92d7-2a400e5b793f",
+      "at": "2026-12-21T04:22:43.502400+00:00",
+      "request_id": "93f65cf7-6589-4d76-b802-e8abd81453f5",
       "server_id": null,
-      "path": "/reports/detail",
+      "path": "/msg/get_message_by_client_msg_id",
+      "http": 200,
+      "code": 0,
+      "fields": {},
+      "curl": "curl -X POST https://test-im-api.oa-test.org/msg/get_message_by_client_msg_id -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"clientMsgID\": \"7ffd8dc8c565b2db4840fbcd3ed061c0\", \"conversationID\": \"si_BotReportAssistant_ouvgll3yjgj33o\"}'"
+    },
+    {
+      "account": "自动化_Anna3",
+      "at": "2026-12-21T04:23:14.522558+00:00",
+      "request_id": "1d0e7142-2711-446b-8bc6-1b62bb38f684",
+      "server_id": null,
+      "path": "/notification/list",
       "http": 200,
       "code": 0,
       "fields": {
-        "reportId": "2134835557803495424"
+        "cursor": 0,
+        "limit": 100
       },
-      "curl": "curl -X POST https://test-im-api.oa-test.org/reports/detail -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"reportId\": \"2134835557803495424\"}'"
+      "curl": "curl -X POST https://test-im-api.oa-test.org/notification/list -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"cursor\": 0, \"limit\": 100}'"
     },
     {
       "account": "自动化_Anna6",
-      "at": "2026-12-21T02:25:56.447061+00:00",
-      "request_id": "54dea2ca-c4f6-4109-b6d0-6e223b757d48",
+      "at": "2026-12-21T04:23:15.667420+00:00",
+      "request_id": "b55781d2-ae34-456d-be27-767f349ed8d0",
+      "server_id": null,
+      "path": "/notification/list",
+      "http": 200,
+      "code": 0,
+      "fields": {
+        "cursor": 0,
+        "limit": 100
+      },
+      "curl": "curl -X POST https://test-im-api.oa-test.org/notification/list -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"cursor\": 0, \"limit\": 100}'"
+    },
+    {
+      "account": "自动化_Anna4",
+      "at": "2026-12-21T04:23:16.718851+00:00",
+      "request_id": "97e14a9d-715c-49e4-b61f-a88e57a6f3c8",
       "server_id": null,
       "path": "/notification/list",
       "http": 200,

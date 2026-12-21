@@ -1,1 +1,1 @@
-{"id":"58cee54ed8805515f253b23c20dfb3b3.d41d8cd98f00b204e9800998ecf8427e","fullName":"BOT-R07","name":"BOT-R07｜重复标记已读不会重复扣减未读","status":"passed","testResultsByEnv":{"default":"597fdf54970ef3bc19b5386f4c059d5a"}}
+{"id":"58cee54ed8805515f253b23c20dfb3b3.d41d8cd98f00b204e9800998ecf8427e","fullName":"BOT-R07","name":"BOT-R07｜重复标记已读不会重复扣减未读","status":"skipped","testResultsByEnv":{"default":"ef729ce20a49994a50d968bfd16cfb2d"}}

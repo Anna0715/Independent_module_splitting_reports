@@ -1,66 +1,8 @@
 {
-  "status": "通过",
+  "status": "待复核",
   "refs": {
-    "tag": "BOT-R09-0efd6caa",
-    "notification": "371306523827115064",
-    "source": "BOT-R10",
-    "report": "2134835565047058432"
+    "tag": "BOT-R09-ce771f5b"
   },
   "sdk": [],
-  "requests": [
-    {
-      "account": "自动化_Anna6",
-      "at": "2026-12-21T02:42:18.985328+00:00",
-      "request_id": "f350930e-6738-480b-8c11-9a6e44ad96c9",
-      "server_id": null,
-      "path": "/notification/list",
-      "http": 200,
-      "code": 0,
-      "fields": {
-        "limit": 100
-      },
-      "curl": "curl -X POST https://test-im-api.oa-test.org/notification/list -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"limit\": 100}'"
-    },
-    {
-      "account": "自动化_Anna6",
-      "at": "2026-12-21T02:42:19.305212+00:00",
-      "request_id": "1346e700-e172-42d1-b426-08e2f6362c7c",
-      "server_id": null,
-      "path": "/notification/detail",
-      "http": 200,
-      "code": 0,
-      "fields": {
-        "notificationID": "371306523827115064"
-      },
-      "curl": "curl -X POST https://test-im-api.oa-test.org/notification/detail -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"notificationID\": \"371306523827115064\"}'"
-    },
-    {
-      "account": "自动化_Anna4",
-      "at": "2026-12-21T02:42:19.668840+00:00",
-      "request_id": "3ba265e9-938d-4756-bfd9-09fa6f07b409",
-      "server_id": null,
-      "path": "/notification/mark_read",
-      "http": 200,
-      "code": 0,
-      "fields": {
-        "notificationIDs": [
-          "371306523827115064"
-        ]
-      },
-      "curl": "curl -X POST https://test-im-api.oa-test.org/notification/mark_read -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"notificationIDs\": [\"371306523827115064\"]}'"
-    },
-    {
-      "account": "自动化_Anna6",
-      "at": "2026-12-21T02:42:20.101011+00:00",
-      "request_id": "c8cb9653-21e2-4ed3-952d-5d77ef8b3689",
-      "server_id": null,
-      "path": "/notification/detail",
-      "http": 200,
-      "code": 0,
-      "fields": {
-        "notificationID": "371306523827115064"
-      },
-      "curl": "curl -X POST https://test-im-api.oa-test.org/notification/detail -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"notificationID\": \"371306523827115064\"}'"
-    }
-  ]
+  "requests": []
 }

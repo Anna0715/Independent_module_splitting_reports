@@ -1,0 +1,20 @@
+{
+  "status": "通过",
+  "refs": {
+    "tag": "BOT-N10-b8ebad78"
+  },
+  "sdk": [],
+  "requests": [
+    {
+      "account": "自动化_Anna6",
+      "at": "2026-12-21T04:31:23.510157+00:00",
+      "request_id": "014fa381-d930-4074-a016-fd3d3340ef6f",
+      "server_id": null,
+      "path": "/notification/list",
+      "http": 200,
+      "code": 1001,
+      "fields": {},
+      "curl": "curl -X POST https://test-im-api.oa-test.org/notification/list -H \"token: ${TEST_TOKEN}\""
+    }
+  ]
+}

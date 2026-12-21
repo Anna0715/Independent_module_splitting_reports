@@ -1,0 +1,120 @@
+{
+  "status": "通过",
+  "refs": {
+    "tag": "BOT-S25-43a63976",
+    "task": "task_vepmgcwm0fby"
+  },
+  "sdk": [
+    {
+      "actor": "自动化_Anna6",
+      "object": "task_vepmgcwm0fby",
+      "ids": [
+        "d968622fb51585e2472cc45a65bb6df0"
+      ],
+      "kind": "task_set_manager",
+      "at": 1797827331978,
+      "sender": "BotSpaceAssistant"
+    }
+  ],
+  "requests": [
+    {
+      "account": "自动化_Anna6",
+      "at": "2026-12-21T04:28:49.651593+00:00",
+      "request_id": "659dea06-c48a-4333-8216-d76f05fba40d",
+      "server_id": null,
+      "path": "/notification/unread_count",
+      "http": 200,
+      "code": 0,
+      "fields": {},
+      "curl": "curl -X POST https://test-im-api.oa-test.org/notification/unread_count -H \"token: ${TEST_TOKEN}\""
+    },
+    {
+      "account": "自动化_Anna3",
+      "at": "2026-12-21T04:28:50.678374+00:00",
+      "request_id": "71230657-d5e2-4dab-bd1a-3a75c2dce5c5",
+      "server_id": "71230657-d5e2-4dab-bd1a-3a75c2dce5c5",
+      "path": "/api/oa/v1/collabbff/tasks/create",
+      "http": 200,
+      "code": 0,
+      "fields": {
+        "status": 2
+      },
+      "curl": "curl -X POST https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/create -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"user_id\": \"ouvgljaz6g7ns4\", \"tenant_id\": \"T1120BFPA\", \"company_id\": \"orvglfbb9yi5to\", \"title\": \"BOT-S25-43a63976\", \"status\": 2, \"source_type\": 1, \"priority\": 0, \"owners\": [{\"user_id\": \"ouvgll3yjgj33o\", \"tenant_id\": \"T1120BFPA\", \"company_id\": \"orvglfbb9yi5to\"}], \"cc\": []}'"
+    },
+    {
+      "account": "自动化_Anna3",
+      "at": "2026-12-21T04:28:51.889043+00:00",
+      "request_id": "4ffd1ba9-3490-4928-9bd6-322b3b7ec5fe",
+      "server_id": "4ffd1ba9-3490-4928-9bd6-322b3b7ec5fe",
+      "path": "/api/oa/v1/collabbff/tasks/task_vepmgcwm0fby",
+      "http": 200,
+      "code": 0,
+      "fields": {},
+      "curl": "curl -X GET https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vepmgcwm0fby -H \"token: ${TEST_TOKEN}\""
+    },
+    {
+      "account": "自动化_Anna6",
+      "at": "2026-12-21T04:28:53.610735+00:00",
+      "request_id": "c068693c-1507-4b1a-b450-46aed4e2b778",
+      "server_id": null,
+      "path": "/msg/get_message_by_client_msg_id",
+      "http": 200,
+      "code": 0,
+      "fields": {},
+      "curl": "curl -X POST https://test-im-api.oa-test.org/msg/get_message_by_client_msg_id -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"clientMsgID\": \"d968622fb51585e2472cc45a65bb6df0\", \"conversationID\": \"si_BotSpaceAssistant_ouvgll3yjgj33o\"}'"
+    },
+    {
+      "account": "自动化_Anna3",
+      "at": "2026-12-21T04:29:09.764611+00:00",
+      "request_id": "85425520-81df-44e1-b187-cc0dc34bd2f3",
+      "server_id": null,
+      "path": "/notification/list",
+      "http": 200,
+      "code": 0,
+      "fields": {
+        "cursor": 0,
+        "limit": 100
+      },
+      "curl": "curl -X POST https://test-im-api.oa-test.org/notification/list -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"cursor\": 0, \"limit\": 100}'"
+    },
+    {
+      "account": "自动化_Anna6",
+      "at": "2026-12-21T04:29:11.134374+00:00",
+      "request_id": "f3ae6a8a-f3e3-42ba-bc5c-bc808dd174cd",
+      "server_id": null,
+      "path": "/notification/list",
+      "http": 200,
+      "code": 0,
+      "fields": {
+        "cursor": 0,
+        "limit": 100
+      },
+      "curl": "curl -X POST https://test-im-api.oa-test.org/notification/list -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"cursor\": 0, \"limit\": 100}'"
+    },
+    {
+      "account": "自动化_Anna4",
+      "at": "2026-12-21T04:29:12.467235+00:00",
+      "request_id": "5ad761b8-4e84-461c-8fad-ade7ec43ac96",
+      "server_id": null,
+      "path": "/notification/list",
+      "http": 200,
+      "code": 0,
+      "fields": {
+        "cursor": 0,
+        "limit": 100
+      },
+      "curl": "curl -X POST https://test-im-api.oa-test.org/notification/list -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"cursor\": 0, \"limit\": 100}'"
+    },
+    {
+      "account": "自动化_Anna6",
+      "at": "2026-12-21T04:29:14.630774+00:00",
+      "request_id": "c5f9848e-68f0-4c53-9141-251f44147052",
+      "server_id": null,
+      "path": "/notification/unread_count",
+      "http": 200,
+      "code": 0,
+      "fields": {},
+      "curl": "curl -X POST https://test-im-api.oa-test.org/notification/unread_count -H \"token: ${TEST_TOKEN}\""
+    }
+  ]
+}

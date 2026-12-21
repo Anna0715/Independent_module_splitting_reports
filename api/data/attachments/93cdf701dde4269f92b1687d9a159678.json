@@ -1,20 +1,8 @@
 {
-  "status": "通过",
+  "status": "待复核",
   "refs": {
-    "tag": "BOT-N04-5c6621fa"
+    "tag": "BOT-N04-1f18e272"
   },
   "sdk": [],
-  "requests": [
-    {
-      "account": "自动化_Anna6",
-      "at": "2026-12-21T02:15:53.617434+00:00",
-      "request_id": "007e8185-fca9-484d-8fc0-47d3721f492c",
-      "server_id": null,
-      "path": "/notification/detail",
-      "http": 200,
-      "code": 1001,
-      "fields": {},
-      "curl": "curl -X POST https://test-im-api.oa-test.org/notification/detail -H \"token: ${TEST_TOKEN}\""
-    }
-  ]
+  "requests": []
 }

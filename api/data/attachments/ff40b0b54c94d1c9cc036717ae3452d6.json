@@ -1,0 +1,58 @@
+{
+  "status": "失败",
+  "refs": {
+    "tag": "BOT-A08-af27421f",
+    "task": "task_vepi7nc0o3ap"
+  },
+  "sdk": [],
+  "requests": [
+    {
+      "account": "自动化_Anna3",
+      "at": "2026-12-21T04:12:21.938872+00:00",
+      "request_id": "188a524c-03e8-483c-bf31-5a19281c3a9f",
+      "server_id": "188a524c-03e8-483c-bf31-5a19281c3a9f",
+      "path": "/api/oa/v1/collabbff/tasks/create",
+      "http": 200,
+      "code": 0,
+      "fields": {
+        "status": 2
+      },
+      "curl": "curl -X POST https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/create -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"user_id\": \"ouvgljaz6g7ns4\", \"tenant_id\": \"T1120BFPA\", \"company_id\": \"orvglfbb9yi5to\", \"title\": \"BOT-A08-af27421f\", \"status\": 2, \"source_type\": 1, \"priority\": 0, \"owners\": [{\"user_id\": \"ouvgll3yjgj33o\", \"tenant_id\": \"T1120BFPA\", \"company_id\": \"orvglfbb9yi5to\"}], \"cc\": []}'"
+    },
+    {
+      "account": "自动化_Anna3",
+      "at": "2026-12-21T04:12:23.039377+00:00",
+      "request_id": "1341b2ab-383a-48af-bfcb-89dedef253cb",
+      "server_id": "1341b2ab-383a-48af-bfcb-89dedef253cb",
+      "path": "/api/oa/v1/collabbff/tasks/task_vepi7nc0o3ap",
+      "http": 200,
+      "code": 0,
+      "fields": {},
+      "curl": "curl -X GET https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vepi7nc0o3ap -H \"token: ${TEST_TOKEN}\""
+    },
+    {
+      "account": "自动化_Anna3",
+      "at": "2026-12-21T04:12:24.301563+00:00",
+      "request_id": "6e15810c-b39b-4808-8c78-bac06f35ce5f",
+      "server_id": "6e15810c-b39b-4808-8c78-bac06f35ce5f",
+      "path": "/api/oa/v1/collabbff/tasks/task_vepi7nc0o3ap/update-reminders/ai",
+      "http": 200,
+      "code": 0,
+      "fields": {
+        "scene": 1
+      },
+      "curl": "curl -X POST https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vepi7nc0o3ap/update-reminders/ai -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"scene\": 1, \"text\": \"提醒自动化_Anna6明天18点更新评论\", \"parseOnly\": true}'"
+    },
+    {
+      "account": "自动化_Anna3",
+      "at": "2026-12-21T04:12:56.928293+00:00",
+      "request_id": "cdb773de-a126-4a0b-b335-9cfec3d0626b",
+      "server_id": "cdb773de-a126-4a0b-b335-9cfec3d0626b",
+      "path": "/api/oa/v1/collabbff/tasks/task_vepi7nc0o3ap/update-reminders",
+      "http": 200,
+      "code": 0,
+      "fields": {},
+      "curl": "curl -X GET https://test-saas-api.oa-test.org/api/oa/v1/collabbff/tasks/task_vepi7nc0o3ap/update-reminders -H \"token: ${TEST_TOKEN}\""
+    }
+  ]
+}

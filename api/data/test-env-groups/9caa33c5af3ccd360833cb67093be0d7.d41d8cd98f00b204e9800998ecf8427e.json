@@ -1,1 +1,1 @@
-{"id":"9caa33c5af3ccd360833cb67093be0d7.d41d8cd98f00b204e9800998ecf8427e","fullName":"BOT-A05","name":"BOT-A05｜关闭重要提醒仍能收到助手结果","status":"passed","testResultsByEnv":{"default":"189d7377d9b3019f652268d05907c62a"}}
+{"id":"9caa33c5af3ccd360833cb67093be0d7.d41d8cd98f00b204e9800998ecf8427e","fullName":"BOT-A05","name":"BOT-A05｜关闭重要提醒仍能收到助手结果","status":"failed","testResultsByEnv":{"default":"6d628fa0cb8c4c582b104fb4628748b7"}}

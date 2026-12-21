@@ -1,0 +1,253 @@
+{
+  "status": "通过",
+  "refs": {
+    "tag": "BOT-A26-3f5f1303",
+    "automation": "aut_ec4b6de58c3c4926bf63f675d39ef3ce",
+    "session": "cs_d599a993-30f0-4522-b448-1130c0ea7e03",
+    "run": "aur_26a08d91e7141b43ac3eaee7"
+  },
+  "sdk": [
+    {
+      "actor": "自动化_Anna6",
+      "object": "aut_ec4b6de58c3c4926bf63f675d39ef3ce",
+      "ids": [
+        "aur_26a08d91e7141b43ac3eaee7:scheduled_result:assistant_bot"
+      ],
+      "kind": "result",
+      "at": 1797826689719,
+      "sender": "BotAIAssistant"
+    },
+    {
+      "actor": "自动化_Anna6",
+      "kind": "automation_reminder_popup",
+      "ids": []
+    }
+  ],
+  "requests": [
+    {
+      "account": "自动化_Anna6",
+      "at": "2026-12-21T04:16:39.475177+00:00",
+      "request_id": "b8bd3bc2-b705-4068-8895-a9760298ee01",
+      "server_id": null,
+      "path": "/chat/automation/create",
+      "http": 200,
+      "code": 0,
+      "fields": {},
+      "curl": "curl -X POST https://test-im-api.oa-test.org/chat/automation/create -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"name\": \"BOT-A26-3f5f1303\", \"prompt\": \"请原样返回 BOT-A26-3f5f1303\", \"mode\": 1, \"schedule\": {\"icalendar\": \"DTSTART;TZID=Asia/Tokyo:20261221T131800\"}, \"reminderSettings\": {\"channels\": [\"APP_POPUP\"]}}'"
+    },
+    {
+      "account": "自动化_Anna6",
+      "at": "2026-12-21T04:16:40.973492+00:00",
+      "request_id": "01cc4698-f992-49b1-b6ba-936cb50de403",
+      "server_id": null,
+      "path": "/chat/automation/update",
+      "http": 200,
+      "code": 0,
+      "fields": {},
+      "curl": "curl -X POST https://test-im-api.oa-test.org/chat/automation/update -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"id\": \"aut_ec4b6de58c3c4926bf63f675d39ef3ce\", \"reminderSettings\": {\"channels\": []}}'"
+    },
+    {
+      "account": "自动化_Anna6",
+      "at": "2026-12-21T04:18:09.818305+00:00",
+      "request_id": "0e7ede81-ca4f-497a-82b3-b46b89c3e0ba",
+      "server_id": null,
+      "path": "/msg/get_message_by_client_msg_id",
+      "http": 200,
+      "code": 0,
+      "fields": {},
+      "curl": "curl -X POST https://test-im-api.oa-test.org/msg/get_message_by_client_msg_id -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"clientMsgID\": \"aur_26a08d91e7141b43ac3eaee7:scheduled_result:assistant_bot\", \"conversationID\": \"si_BotAIAssistant_ouvgll3yjgj33o\"}'"
+    },
+    {
+      "account": "自动化_Anna6",
+      "at": "2026-12-21T04:18:40.840029+00:00",
+      "request_id": "2fbbc652-777f-4222-b843-24409f2e9919",
+      "server_id": null,
+      "path": "/chat/automation/detail",
+      "http": 200,
+      "code": 0,
+      "fields": {},
+      "curl": "curl -X POST https://test-im-api.oa-test.org/chat/automation/detail -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"id\": \"aut_ec4b6de58c3c4926bf63f675d39ef3ce\"}'"
+    },
+    {
+      "account": "自动化_Anna6",
+      "at": "2026-12-21T04:18:41.999403+00:00",
+      "request_id": "c9069e03-7158-45e8-943b-edaf3b7e655c",
+      "server_id": null,
+      "path": "/chat/assistant/session/detail",
+      "http": 200,
+      "code": 0,
+      "fields": {
+        "limit": 100
+      },
+      "curl": "curl -X POST https://test-im-api.oa-test.org/chat/assistant/session/detail -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"tenantId\": \"T1120BFPA\", \"sessionId\": \"cs_d599a993-30f0-4522-b448-1130c0ea7e03\", \"limit\": 100}'"
+    },
+    {
+      "account": "自动化_Anna3",
+      "at": "2026-12-21T04:18:43.326197+00:00",
+      "request_id": "8d6be38a-d30a-4128-b975-7c9e6fce3523",
+      "server_id": null,
+      "path": "/notification/list",
+      "http": 200,
+      "code": 0,
+      "fields": {
+        "cursor": 0,
+        "limit": 100
+      },
+      "curl": "curl -X POST https://test-im-api.oa-test.org/notification/list -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"cursor\": 0, \"limit\": 100}'"
+    },
+    {
+      "account": "自动化_Anna3",
+      "at": "2026-12-21T04:18:44.330566+00:00",
+      "request_id": "2d8d98ce-d883-4c19-93fd-1611bd0b6f6d",
+      "server_id": null,
+      "path": "/notification/list",
+      "http": 200,
+      "code": 0,
+      "fields": {
+        "cursor": 0,
+        "limit": 100
+      },
+      "curl": "curl -X POST https://test-im-api.oa-test.org/notification/list -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"cursor\": 0, \"limit\": 100}'"
+    },
+    {
+      "account": "自动化_Anna3",
+      "at": "2026-12-21T04:18:45.374437+00:00",
+      "request_id": "d3ce2213-2c9a-43ee-82e7-80c63ed30963",
+      "server_id": null,
+      "path": "/notification/list",
+      "http": 200,
+      "code": 0,
+      "fields": {
+        "cursor": 0,
+        "limit": 100
+      },
+      "curl": "curl -X POST https://test-im-api.oa-test.org/notification/list -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"cursor\": 0, \"limit\": 100}'"
+    },
+    {
+      "account": "自动化_Anna3",
+      "at": "2026-12-21T04:18:46.436538+00:00",
+      "request_id": "ed2c160f-0d1f-45cc-ba1b-ac40df4cc0ce",
+      "server_id": null,
+      "path": "/notification/list",
+      "http": 200,
+      "code": 0,
+      "fields": {
+        "cursor": 0,
+        "limit": 100
+      },
+      "curl": "curl -X POST https://test-im-api.oa-test.org/notification/list -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"cursor\": 0, \"limit\": 100}'"
+    },
+    {
+      "account": "自动化_Anna6",
+      "at": "2026-12-21T04:18:47.480616+00:00",
+      "request_id": "b23c7d04-2e98-477f-a9da-fb613c52b903",
+      "server_id": null,
+      "path": "/notification/list",
+      "http": 200,
+      "code": 0,
+      "fields": {
+        "cursor": 0,
+        "limit": 100
+      },
+      "curl": "curl -X POST https://test-im-api.oa-test.org/notification/list -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"cursor\": 0, \"limit\": 100}'"
+    },
+    {
+      "account": "自动化_Anna6",
+      "at": "2026-12-21T04:18:48.527304+00:00",
+      "request_id": "034a0235-3926-4a66-89bb-c3441e7ee484",
+      "server_id": null,
+      "path": "/notification/list",
+      "http": 200,
+      "code": 0,
+      "fields": {
+        "cursor": 0,
+        "limit": 100
+      },
+      "curl": "curl -X POST https://test-im-api.oa-test.org/notification/list -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"cursor\": 0, \"limit\": 100}'"
+    },
+    {
+      "account": "自动化_Anna6",
+      "at": "2026-12-21T04:18:49.582672+00:00",
+      "request_id": "c060154d-3620-4355-b476-3fac6bd0ab7f",
+      "server_id": null,
+      "path": "/notification/list",
+      "http": 200,
+      "code": 0,
+      "fields": {
+        "cursor": 0,
+        "limit": 100
+      },
+      "curl": "curl -X POST https://test-im-api.oa-test.org/notification/list -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"cursor\": 0, \"limit\": 100}'"
+    },
+    {
+      "account": "自动化_Anna6",
+      "at": "2026-12-21T04:18:50.625669+00:00",
+      "request_id": "afc8f642-8b50-4d6c-919b-7db0f840c8a0",
+      "server_id": null,
+      "path": "/notification/list",
+      "http": 200,
+      "code": 0,
+      "fields": {
+        "cursor": 0,
+        "limit": 100
+      },
+      "curl": "curl -X POST https://test-im-api.oa-test.org/notification/list -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"cursor\": 0, \"limit\": 100}'"
+    },
+    {
+      "account": "自动化_Anna4",
+      "at": "2026-12-21T04:18:51.792197+00:00",
+      "request_id": "bc19fb6f-675f-48fa-a9ab-4bcf1a6b087f",
+      "server_id": null,
+      "path": "/notification/list",
+      "http": 200,
+      "code": 0,
+      "fields": {
+        "cursor": 0,
+        "limit": 100
+      },
+      "curl": "curl -X POST https://test-im-api.oa-test.org/notification/list -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"cursor\": 0, \"limit\": 100}'"
+    },
+    {
+      "account": "自动化_Anna4",
+      "at": "2026-12-21T04:18:52.726908+00:00",
+      "request_id": "a083f199-2503-41be-9620-48338f5bae46",
+      "server_id": null,
+      "path": "/notification/list",
+      "http": 200,
+      "code": 0,
+      "fields": {
+        "cursor": 0,
+        "limit": 100
+      },
+      "curl": "curl -X POST https://test-im-api.oa-test.org/notification/list -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"cursor\": 0, \"limit\": 100}'"
+    },
+    {
+      "account": "自动化_Anna4",
+      "at": "2026-12-21T04:18:53.770397+00:00",
+      "request_id": "9f03c4b3-0410-4ba1-82e5-d3e2251bbfd4",
+      "server_id": null,
+      "path": "/notification/list",
+      "http": 200,
+      "code": 0,
+      "fields": {
+        "cursor": 0,
+        "limit": 100
+      },
+      "curl": "curl -X POST https://test-im-api.oa-test.org/notification/list -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"cursor\": 0, \"limit\": 100}'"
+    },
+    {
+      "account": "自动化_Anna4",
+      "at": "2026-12-21T04:18:54.816379+00:00",
+      "request_id": "e9d5fa32-7aea-494f-8f84-d8312eceb251",
+      "server_id": null,
+      "path": "/notification/list",
+      "http": 200,
+      "code": 0,
+      "fields": {
+        "cursor": 0,
+        "limit": 100
+      },
+      "curl": "curl -X POST https://test-im-api.oa-test.org/notification/list -H \"token: ${TEST_TOKEN}\" -H 'Content-Type: application/json' --data '{\"cursor\": 0, \"limit\": 100}'"
+    }
+  ]
+}
