@@ -1,20 +1,20 @@
 {
-  "source_digest": "51cdaf5390cc82ad0d51866012fbfaeb7542b972840cdb5f8279b709e605e8a0",
+  "source_digest": "2081f40651ec39221e1c3d63f738bc1bf0105bdc63b5044f4d53a4b2b4eb74bc",
   "title": "产品模块拆分测试报告",
   "module": "通知模块（空间任务、汇报、AI助手）",
-  "batch": "notify-single-v2",
+  "batch": "notify-pair-20261221",
   "standard_version": "2026-12-17.2",
   "standard_digest": "614dd49850e384e57d457f2b30b9e2c0a601575bdc50ce8f4816f12e98e83b8b",
   "counts": {
-    "passed": 54,
-    "pending": 21,
+    "passed": 56,
+    "pending": 19,
     "blocked": 43
   },
   "identity": {
     "report_series": "independent-splitting-test-api-notification",
     "target_report_url": "https://anna0715.github.io/Independent_module_splitting_reports/index.html",
     "client": "api",
-    "previous_batch": "notify-20261221-01"
+    "previous_batch": "notify-single-v2"
   },
   "cases": [
     "BOT-S01",
@@ -135,5 +135,9 @@
     "BOT-M09",
     "BOT-M10",
     "BOT-M12"
+  ],
+  "executed_this_batch": [
+    "BOT-A08",
+    "BOT-R27"
   ]
 }
